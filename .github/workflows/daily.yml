@@ -1,0 +1,38 @@
+name: 2 - Publish today
+on:
+  schedule:
+    - cron: "7 17 * * *"   # 19:07 in Kigali
+  workflow_dispatch:
+    inputs:
+      test_only:
+        description: "Test only (do not publish)"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency: instagram-agent
+jobs:
+  publish:
+    if: vars.PAUSED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt
+      - name: Publish
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IMAGE_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
+          PAGE_LANGUAGE: ${{ vars.PAGE_LANGUAGE }}
+          AI_LABEL: ${{ vars.AI_LABEL }}
+          DRY_RUN: ${{ inputs.test_only }}
+        run: python agent/publish.py
+      - name: Save the log
+        run: |
+          git config user.name "page-agent"
+          git config user.email "page-agent@users.noreply.github.com"
+          [ -f log.json ] && git add log.json
+          git diff --cached --quiet || (git commit -m "Published today" && git push)

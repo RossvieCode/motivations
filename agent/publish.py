@@ -1,0 +1,84 @@
+"""Daily: publish today's post, or a backup post from the bank."""
+import datetime as dt, os, sys, time
+import requests
+import checks
+from common import BANK, LOG, PILLARS, POSTS, ROOT, caption, load, save, today
+
+BASE = (os.getenv("IG_BASE") or "https://graph.instagram.com").rstrip("/")
+WAIT = float(os.getenv("POLL_SECONDS") or 30)
+
+
+def ig(method, path, **params):
+    params["access_token"] = os.environ["IG_TOKEN"]
+    r = requests.request(method, f"{BASE}/{path}", timeout=60, **({"params": params} if method == "GET" else {"data": params}))
+    if not r.ok:
+        # the message only: never print the URL, it can hold the token
+        try: msg = r.json()["error"]["message"]
+        except Exception: msg = "no details"
+        raise SystemExit(f"Instagram error {r.status_code} on {path.split('/')[-1]}: {msg}")
+    return r.json()
+
+
+def wait(container):
+    for _ in range(12):
+        s = ig("GET", container, fields="status_code")["status_code"]
+        if s == "FINISHED": return
+        if s in ("ERROR", "EXPIRED"): raise SystemExit(f"Instagram could not process the images: {s}")
+        time.sleep(WAIT)
+    raise SystemExit("Instagram took too long to process the images")
+
+
+def pick(day, log):
+    folder = POSTS / day.isoformat()
+    if (folder / "post.json").exists() and (folder / "1.jpg").exists(): return folder
+    since = (day - dt.timedelta(days=60)).isoformat()
+    used = {e["folder"] for e in log if e["date"] >= since}
+    for f in sorted(BANK.glob(f"{PILLARS[day.weekday()]}*/post.json")):
+        if (f.parent / "1.jpg").exists() and f.parent.relative_to(ROOT).as_posix() not in used: return f.parent
+    return None
+
+
+def main():
+    day, log = today(), load(LOG, [])
+    if any(e["date"] == day.isoformat() for e in log): return print("Already posted today.")
+    folder = pick(day, log)
+    if not folder: raise SystemExit("No safe post is available today, so nothing was published.")
+    post = load(folder / "post.json")
+    bad = checks.problems(post)
+    if bad: raise SystemExit(f"Blocked by the safety checks: {bad}")
+    text, rel = caption(post), folder.relative_to(ROOT).as_posix()
+    urls = [f"{os.environ['IMAGE_BASE'].rstrip('/')}/{rel}/{i+1}.jpg" for i in range(len(post["slides"]))]
+    if os.getenv("DRY_RUN") == "true":
+        return print("TEST ONLY, nothing published.\n\n" + "\n".join(post["slides"]) + f"\n\n{text}\n\n" + "\n".join(urls)
+                     + ("\nWill go out as a reel." if (folder / "reel.mp4").exists() else ""))
+
+    kind = "slides"
+    me = ig("GET", "me", fields="user_id,username")
+    uid = me["user_id"]
+    # A crash after publishing must not cause a double post.
+    recent = ig("GET", f"{uid}/media", fields="id,caption", limit=5).get("data", [])
+    if not any((m.get("caption") or "").strip() == text for m in recent):
+        label = {} if os.getenv("AI_LABEL") == "false" else {"is_ai_generated": "true"}
+        main_id = None
+        if (folder / "reel.mp4").exists():
+            try:
+                main_id = ig("POST", f"{uid}/media", media_type="REELS", video_url=f"{os.environ['IMAGE_BASE'].rstrip('/')}/{rel}/reel.mp4",
+                             caption=text, share_to_feed="true", thumb_offset="1500", **label)["id"]
+                wait(main_id); kind = "reel"
+            except SystemExit as e: main_id = None; print(f"The reel did not work, posting the slides instead. {e}")
+        if main_id is None and len(urls) == 1:
+            main_id = ig("POST", f"{uid}/media", image_url=urls[0], caption=text, alt_text=post["alt"], **label)["id"]; wait(main_id)
+        elif main_id is None:
+            kids = [ig("POST", f"{uid}/media", image_url=u, is_carousel_item="true")["id"] for u in urls]
+            for k in kids: wait(k)
+            main_id = ig("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(kids), caption=text, **label)["id"]; wait(main_id)
+        media_id = ig("POST", f"{uid}/media_publish", creation_id=main_id)["id"]
+    else: media_id = next(m.get("id") for m in recent if (m.get("caption") or "").strip() == text)
+    log.append({"date": day.isoformat(), "pillar": post["pillar"], "style": post["style"], "topic": post.get("topic", ""),
+                "hook": post["slides"][0], "sources": post.get("sources", []), "folder": rel, "kind": kind, "media_id": media_id})
+    save(LOG, log)
+    print(f"Published to @{me.get('username')}: {post['slides'][0]}")
+
+
+if __name__ == "__main__":
+    main()
