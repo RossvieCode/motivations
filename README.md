@@ -1,7 +1,7 @@
 # Instagram page agent
 
 - **Every Sunday, about 17:17 (Kigali):** reads how past posts did, then writes, checks and draws the next 21 posts and checks the Instagram token.
-- **Three times a day, about 07:07, 12:37 and 19:07 (Kigali):** publishes one post: slides, or a reel about once a day. If Instagram refuses a reel, the slides go out instead. GitHub can start scheduled jobs late. If a run is so late that two posts would land within 2.5 hours, one is skipped.
+- **Three times a day, about 07:07, 12:37 and 19:07 (Kigali):** publishes one post: slides, or a reel about once a day. If Instagram refuses a reel, the slides go out instead. GitHub can start scheduled jobs late or skip them, so each slot has spare start times. If a run is so late that two posts would land within 2.5 hours, one is skipped.
 
 ## Safety without manual review
 
