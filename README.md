@@ -1,6 +1,6 @@
 # Instagram page agent
 
-- **Every Sunday, about 17:17 (Kigali):** reads how past posts did, then writes, checks and draws the next 7 posts and renews the Instagram token.
+- **Every Sunday, about 17:17 (Kigali):** reads how past posts did, then writes, checks and draws the next 7 posts and checks the Instagram token.
 - **Every day, about 19:07 (Kigali):** publishes one post: slides, or a reel about twice a week. If Instagram refuses a reel, the slides go out instead. GitHub can start scheduled jobs late.
 
 ## Safety without manual review
@@ -25,29 +25,28 @@ Never paste a token or key into a file or a chat. They go only in GitHub Secrets
 ### 1. Instagram
 Switch the page to a professional account (Creator or Business) and make it public.
 
-### 2. Meta app
-1. At developers.facebook.com, click **Create App**. Choose **Other**, then **Business**. Name it and finish.
-2. Find **Instagram** and click **Set up**.
-3. Open **Instagram > API setup with Instagram login**.
-4. Add your page's account and log in. If it asks for a tester invite, accept it in Instagram's website permissions settings.
-5. Click **Generate token**. Allow `instagram_business_basic` and `instagram_business_content_publish`. Also allow `instagram_business_manage_insights`, so the agent can learn from your numbers. It works without it. Do not add messages or comments.
-6. Copy the token. It lasts 60 days, and the agent renews it weekly.
+### 2. Meta app (Unified login)
+1. At developers.facebook.com, open the app, then **Use cases > Instagram > Customize > API setup with Unified login**.
+2. Connect a business portfolio, and add the Instagram account to it in Meta Business Suite.
+3. Create the login configuration from the template. Keep `instagram_basic`, `instagram_content_publish` and `instagram_manage_insights`. Token expiry: never.
+4. Add the account as an **Instagram Tester** and accept the invite on instagram.com.
+5. Click **Generate token** and copy it straight into GitHub Secrets.
 
-Meta changes these labels sometimes. App Review should not be needed for an app that serves only your own account.
+App Review should not be needed for an app that serves only your own account. Older Instagram login tokens (60 days) also work, but then `GH_PAT` is needed so the agent can renew them.
 
 ### 3. Claude API key
 At platform.claude.com, add a small credit, set a monthly spend limit and create an API key.
 
 ### 4. GitHub
 1. Create a **public** repository. Instagram must be able to load the images. Anyone can also see upcoming posts there.
-2. Create a fine-grained token (**Settings > Developer settings**) for this repository only, with **Secrets: Read and write**. Note its expiry date.
+2. Only for older Instagram login tokens: create a fine-grained token (**Settings > Developer settings**) for this repository only, with **Secrets: Read and write**. Note its expiry date.
 3. In the repository, open **Settings > Secrets and variables > Actions** and add these **Secrets**:
 
 | Secret | Value |
 |---|---|
 | `IG_TOKEN` | Instagram token from step 2 |
 | `ANTHROPIC_API_KEY` | Claude key from step 3 |
-| `GH_PAT` | GitHub token from step 4.2 |
+| `GH_PAT` (only for older Instagram login tokens) | GitHub token from step 4.2 |
 | `HF_KEY` (optional) | Higgsfield API key |
 
 4. Under **Variables**, add `PAUSED` = `true` for now. Optional: `PAGE_LANGUAGE` (`English` or `French`; the backup posts in `bank/` are in English).

@@ -1,15 +1,15 @@
 """Daily: publish today's post, or a backup post from the bank."""
 import datetime as dt, os, sys, time
 import requests
-import checks
+import checks, meta
 from common import BANK, LOG, PILLARS, POSTS, ROOT, caption, load, save, today
 
-BASE = (os.getenv("IG_BASE") or "https://graph.instagram.com").rstrip("/")
+BASE = meta.base()
 WAIT = float(os.getenv("POLL_SECONDS") or 30)
 
 
 def ig(method, path, **params):
-    params["access_token"] = os.environ["IG_TOKEN"]
+    params["access_token"] = os.environ["IG_TOKEN"].strip()
     r = requests.request(method, f"{BASE}/{path}", timeout=60, **({"params": params} if method == "GET" else {"data": params}))
     if not r.ok:
         # the message only: never print the URL, it can hold the token
@@ -53,8 +53,10 @@ def main():
                      + ("\nWill go out as a reel." if (folder / "reel.mp4").exists() else ""))
 
     kind = "slides"
-    me = ig("GET", "me", fields="user_id,username")
-    uid = me["user_id"]
+    if meta.unified():
+        uid = meta.account_id(); me = ig("GET", uid, fields="username")
+    else:
+        me = ig("GET", "me", fields="user_id,username"); uid = me["user_id"]
     # A crash after publishing must not cause a double post.
     recent = ig("GET", f"{uid}/media", fields="id,caption", limit=5).get("data", [])
     if not any((m.get("caption") or "").strip() == text for m in recent):

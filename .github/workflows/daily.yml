@@ -25,6 +25,7 @@ jobs:
       - name: Publish
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
           IMAGE_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
           PAGE_LANGUAGE: ${{ vars.PAGE_LANGUAGE }}
           AI_LABEL: ${{ vars.AI_LABEL }}

@@ -1,10 +1,11 @@
 """Weekly: reads how past posts did, so the next ones can be better. Works without the numbers too."""
 import datetime as dt, os
 import requests
+import meta
 from common import LOG, load, save, today
 from styles import STYLES
 
-BASE = (os.getenv("IG_BASE") or "https://graph.instagram.com").rstrip("/")
+BASE = meta.base()
 WANTED = ("reach", "shares", "saved", "comments", "likes")
 
 
@@ -13,7 +14,7 @@ def collect():
     for e in log:
         age = (today() - dt.date.fromisoformat(e["date"])).days
         if not e.get("media_id") or not 3 <= age <= 35: continue       # Meta's numbers can be two days late
-        r = requests.get(f"{BASE}/{e['media_id']}/insights", timeout=60, params={"metric": ",".join(WANTED), "access_token": os.environ["IG_TOKEN"]})
+        r = requests.get(f"{BASE}/{e['media_id']}/insights", timeout=60, params={"metric": ",".join(WANTED), "access_token": os.environ["IG_TOKEN"].strip()})
         if not r.ok:
             try: msg = r.json()["error"]["message"]
             except Exception: msg = "no details"

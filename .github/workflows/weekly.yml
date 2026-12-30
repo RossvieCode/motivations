@@ -20,6 +20,7 @@ jobs:
       - name: Read last posts' numbers
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
         run: python agent/learn.py
       - name: Write, check and draw the posts
         env:
@@ -49,5 +50,6 @@ jobs:
       - name: Renew the Instagram token
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: python agent/refresh_token.py
