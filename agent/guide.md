@@ -67,7 +67,14 @@ Childhood is the root, but the posts are about life now. **At most one post a we
 
 **Look:** the program picks one of 13 looks for each post, so neighbouring posts never look alike.
 
-**Caption:** two or three short sentences, one small step, then one invitation: send, save or comment. The program adds the support line.
+**Caption, in this order**
+
+1. The first line works alone and holds the words people search for, such as people pleasing, hypervigilance, texting anxiety, childhood trauma. Never a dictionary tone.
+2. One or two short lines with one small step.
+3. One invitation: send it to an exact kind of friend, save it, or answer one easy question.
+4. In about one post out of three, end with: "Follow @summersaveus. One post like this every evening."
+
+Use 4 or 5 exact hashtags that people search for. The program adds the support line.
 
 # 5. First four weeks of topics
 

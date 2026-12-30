@@ -58,8 +58,10 @@ Up to 5 hashtags. "alt" says in one sentence what the post reads. "sources" list
 claim, else []. For looks with "photo": true, also give "photo" (the best library name) and "image_prompt" (one ordinary place
 or object that belongs to the story, no people).
 
+For reel looks, "music" is 2 to 5 English words to search for a fitting instrumental, such as "sad piano instrumental".
+
 Reply with JSON only:
-{{"posts":[{{"date":"...","topic":"...","slides":["..."],"caption":"...","hashtags":["#..."],"alt":"...","sources":[],"to":"","photo":"","image_prompt":""}}]}}""")["posts"]
+{{"posts":[{{"date":"...","topic":"...","slides":["..."],"caption":"...","hashtags":["#..."],"alt":"...","sources":[],"to":"","music":"","photo":"","image_prompt":""}}]}}""")["posts"]
 
 
 def review(posts):

@@ -28,7 +28,6 @@ jobs:
           IG_USER_ID: ${{ vars.IG_USER_ID || '17841416527272886' }}
           IMAGE_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
           PAGE_LANGUAGE: ${{ vars.PAGE_LANGUAGE }}
-          AI_LABEL: ${{ vars.AI_LABEL }}
           DRY_RUN: ${{ inputs.test_only }}
           CHECK_IMAGES: "true"
         run: python agent/publish.py

@@ -72,4 +72,5 @@ Without `ANTHROPIC_API_KEY`, the agent publishes the prepared posts in `bank/`, 
 - **Remove an upcoming post:** delete its folder in `posts/`.
 - **Change topics or voice:** edit `agent/guide.md`.
 - **Something failed:** GitHub emails you, if Actions notifications are on.
-- Posts carry Instagram's AI label. Set `AI_LABEL` to `false` only if you write the posts yourself.
+- **AI label:** only posts with AI photos carry it, because Instagram stops recommending realistic AI photos without it. For your own real photos, add `"ai": false` to their entry in `library.json`, and no label is used.
+- **Music:** reels use a track from Meta's catalogue when Meta allows it for the account. Otherwise they keep the sound made by the program.

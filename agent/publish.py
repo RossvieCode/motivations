@@ -1,7 +1,8 @@
 """Daily: publish today's post, or a backup post from the bank."""
 import datetime as dt, os, sys, time
 import requests
-import checks, meta
+import checks, meta, music
+from styles import STYLES
 from common import BANK, LOG, PILLARS, POSTS, ROOT, caption, load, save, today
 
 BASE = meta.base()
@@ -39,9 +40,16 @@ def pick(day, log):
     return None
 
 
+def ai_label(post):
+    """Meta asks for the label on realistic AI photos and video. Text designs do not need it."""
+    if not STYLES[post["style"]]["photo"]: return {}
+    own = {e["name"] for e in load(ROOT / "library" / "library.json", []) if e.get("ai") is False}
+    return {} if post.get("photo") in own else {"is_ai_generated": "true"}
+
+
 def main():
     day, log = today(), load(LOG, [])
-    if any(e["date"] == day.isoformat() for e in log): return print("Already posted today.")
+    if os.getenv("DRY_RUN") != "true" and any(e["date"] == day.isoformat() for e in log): return print("Already posted today.")
     folder = pick(day, log)
     if not folder: raise SystemExit("No safe post is available today, so nothing was published.")
     post = load(folder / "post.json")
@@ -54,10 +62,16 @@ def main():
         else: name = ig("GET", "me", fields="user_id,username").get("username")
         missing = [u for u in urls if requests.head(u, timeout=60).status_code != 200] if os.getenv("CHECK_IMAGES") == "true" else []
         if missing: raise SystemExit(f"These images cannot be loaded: {missing}")
+        if meta.unified():
+            for f in sorted(BANK.glob("*/post.json")):
+                p = load(f)
+                if not STYLES[p["style"]].get("reel"): continue
+                try: print(f"Music for {f.parent.name} ({p.get('music')}):", [music.name(t) for t in music.search(p.get("music") or "calm piano instrumental")[:8]])
+                except Exception as e: print(f"Music for {f.parent.name}: {e}"); break
         return print(f"Connected to @{name}.\nTEST ONLY, nothing published.\n\n" + "\n".join(post["slides"]) + f"\n\n{text}\n\n" + "\n".join(urls)
                      + ("\nWill go out as a reel." if (folder / "reel.mp4").exists() else ""))
 
-    kind = "slides"
+    kind, song = "slides", None
     if meta.unified():
         uid = meta.account_id(); me = ig("GET", uid, fields="username")
     else:
@@ -65,14 +79,16 @@ def main():
     # A crash after publishing must not cause a double post.
     recent = ig("GET", f"{uid}/media", fields="id,caption", limit=5).get("data", [])
     if not any((m.get("caption") or "").strip() == text for m in recent):
-        label = {} if os.getenv("AI_LABEL") == "false" else {"is_ai_generated": "true"}
-        main_id = None
+        label, main_id = ai_label(post), None
         if (folder / "reel.mp4").exists():
-            try:
+            track = music.pick(post, {e.get("music_id") for e in log[-30:]}) if meta.unified() else None
+            for t in ([track, None] if track else [None]):
+              sound = {"audio_configuration": music.config(t)} if t else {}
+              try:
                 main_id = ig("POST", f"{uid}/media", media_type="REELS", video_url=f"{os.environ['IMAGE_BASE'].rstrip('/')}/{rel}/reel.mp4",
-                             caption=text, share_to_feed="true", thumb_offset="1500", **label)["id"]
-                wait(main_id); kind = "reel"
-            except SystemExit as e: main_id = None; print(f"The reel did not work, posting the slides instead. {e}")
+                             caption=text, share_to_feed="true", thumb_offset="1500", **sound, **label)["id"]
+                wait(main_id); kind = "reel"; song = t; break
+              except SystemExit as e: main_id = None; print(f"The reel did not work {'with music' if t else 'at all, posting the slides instead'}. {e}")
         if main_id is None and len(urls) == 1:
             main_id = ig("POST", f"{uid}/media", image_url=urls[0], caption=text, alt_text=post["alt"], **label)["id"]; wait(main_id)
         elif main_id is None:
@@ -82,7 +98,8 @@ def main():
         media_id = ig("POST", f"{uid}/media_publish", creation_id=main_id)["id"]
     else: media_id = next(m.get("id") for m in recent if (m.get("caption") or "").strip() == text)
     log.append({"date": day.isoformat(), "pillar": post["pillar"], "style": post["style"], "topic": post.get("topic", ""),
-                "hook": post["slides"][0], "sources": post.get("sources", []), "folder": rel, "kind": kind, "media_id": media_id})
+                "hook": post["slides"][0], "sources": post.get("sources", []), "folder": rel, "kind": kind, "media_id": media_id,
+                **({"music": music.name(song), "music_id": song["audio_id"]} if song else {})})
     save(LOG, log)
     print(f"Published to @{me.get('username')}: {post['slides'][0]}")
 
