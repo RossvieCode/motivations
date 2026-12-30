@@ -1,7 +1,7 @@
 # Instagram page agent
 
-- **Every Sunday, about 17:17 (Kigali):** reads how past posts did, then writes, checks and draws the next 7 posts and checks the Instagram token.
-- **Every day, about 19:07 (Kigali):** publishes one post: slides, or a reel about twice a week. If Instagram refuses a reel, the slides go out instead. GitHub can start scheduled jobs late.
+- **Every Sunday, about 17:17 (Kigali):** reads how past posts did, then writes, checks and draws the next 21 posts and checks the Instagram token.
+- **Three times a day, about 07:07, 12:37 and 19:07 (Kigali):** publishes one post: slides, or a reel about once a day. If Instagram refuses a reel, the slides go out instead. GitHub can start scheduled jobs late. If a run is so late that two posts would land within 2.5 hours, one is skipped.
 
 ## Safety without manual review
 
@@ -64,7 +64,7 @@ After 10 posts with at least 50 reach, looks that people send and save come up m
 
 ## Free mode
 
-Without `ANTHROPIC_API_KEY`, the agent publishes the prepared posts in `bank/`, one a day, and writes nothing new. No post repeats within 60 days. Add the key at any time to switch on new posts.
+Without `ANTHROPIC_API_KEY`, the agent publishes the prepared posts in `bank/`, three a day, in the order of `bank/order.json`, and writes nothing new. No post repeats within 60 days. Add the key at any time to switch on new posts.
 
 ## Later
 

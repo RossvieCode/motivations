@@ -1,7 +1,9 @@
 name: 2 - Publish today
 on:
   schedule:
-    - cron: "7 17 * * *"   # 19:07 in Kigali
+    - cron: "7 5 * * *"     # 07:07 in Kigali
+    - cron: "37 10 * * *"   # 12:37
+    - cron: "7 17 * * *"    # 19:07
   workflow_dispatch:
     inputs:
       test_only:
@@ -30,10 +32,11 @@ jobs:
           PAGE_LANGUAGE: ${{ vars.PAGE_LANGUAGE }}
           DRY_RUN: ${{ inputs.test_only }}
           CHECK_IMAGES: "true"
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
         run: python agent/publish.py
       - name: Save the log
         run: |
           git config user.name "page-agent"
           git config user.email "page-agent@users.noreply.github.com"
           [ -f log.json ] && git add log.json
-          git diff --cached --quiet || (git commit -m "Published today" && git push)
+          git diff --cached --quiet || (git commit -m "Published" && git pull --rebase -q && git push)

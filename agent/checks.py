@@ -25,9 +25,13 @@ STAT = re.compile(r"\d+\s?%|\b(?:\d+|one|two|three|four|five|six|seven|eight|nin
                   r"\bstudy (?:shows|finds|found)\b|\bresearch(?:ers)?\b", re.I)
 
 
-def about_parents(post):
+CHILDHOOD = re.compile(r"childhood|trauma|\bgr[eo]w(?:ing)? up\b|\bas a (?:child|kid)\b|\bwhen (?:you|he|she|they|i) (?:was|were) (?:little|small|young|a child|a kid|\w+ years old)\b|\binner ?child", re.I)
+
+
+def about_past(post):
+    """Childhood, trauma or parents. The page is about life now, so these stay rare."""
     to = post.get("to", "") if post["style"] == "message" else ""
-    return bool(PARENTS.search(" ".join([*post["slides"], to])))
+    return bool(PARENTS.search(" ".join([*post["slides"], to])) or CHILDHOOD.search(" ".join([*post["slides"], post["caption"], *post["hashtags"]])))
 
 
 def problems(post, recent_hooks=()):

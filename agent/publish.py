@@ -1,9 +1,9 @@
-"""Daily: publish today's post, or a backup post from the bank."""
+"""Three times a day: publish the next post, or a backup post from the bank."""
 import datetime as dt, os, sys, time
 import requests
 import checks, meta, music
 from styles import STYLES
-from common import BANK, LOG, PILLARS, POSTS, ROOT, caption, load, save, today
+from common import BANK, LOG, POSTS, ROOT, SLOTS, THEMES, caption, load, now, save, today
 
 BASE = meta.base()
 WAIT = float(os.getenv("POLL_SECONDS") or 30)
@@ -30,13 +30,26 @@ def wait(container):
 
 
 def pick(day, log):
-    folder = POSTS / day.isoformat()
-    if (folder / "post.json").exists() and (folder / "1.jpg").exists(): return folder
     since = (day - dt.timedelta(days=60)).isoformat()
     used = {e["folder"] for e in log if e["date"] >= since}
-    todays = sorted(BANK.glob(f"{PILLARS[day.weekday()]}*/post.json"))
-    for f in todays + [f for f in sorted(BANK.glob("*/post.json")) if f not in todays]:
-        if (f.parent / "1.jpg").exists() and f.parent.relative_to(ROOT).as_posix() not in used: return f.parent
+    ready = [POSTS / f"{day}-{n}" for n in range(1, len(SLOTS) + 1)]
+    names = load(BANK / "order.json", [])
+    bank = [BANK / n for n in names] + [f.parent for f in sorted(BANK.glob("*/post.json")) if f.parent.name not in names]
+    hour = now().hour; fits = THEMES[0 if hour < 12 else 1 if hour < 17 else 2]
+    ready += sorted(bank, key=lambda f: f.name.split("-")[0] not in fits)      # morning posts in the morning, and so on
+    for f in ready:
+        if (f / "post.json").exists() and (f / "1.jpg").exists() and f.relative_to(ROOT).as_posix() not in used: return f
+    return None
+
+
+def too_soon(day, log):
+    """Never more than the day's number of posts, never ahead of the clock, and never two close together when GitHub runs late."""
+    t, done = now(), sum(e["date"] == day.isoformat() for e in log)
+    if done >= len(SLOTS): return f"Already posted {done} times today."
+    if os.getenv("MANUAL") == "true": return None
+    if done >= sum((t.hour, t.minute) >= s for s in SLOTS): return "This slot's post is already out."
+    last = next((e["time"] for e in reversed(log) if e.get("time")), None)
+    if last and (t - dt.datetime.fromisoformat(last)).total_seconds() < 9000: return "The last post is less than 2.5 hours old, so this one is skipped."
     return None
 
 
@@ -49,7 +62,8 @@ def ai_label(post):
 
 def main():
     day, log = today(), load(LOG, [])
-    if os.getenv("DRY_RUN") != "true" and any(e["date"] == day.isoformat() for e in log): return print("Already posted today.")
+    why = too_soon(day, log)
+    if why and os.getenv("DRY_RUN") != "true": return print(why)
     folder = pick(day, log)
     if not folder: raise SystemExit("No safe post is available today, so nothing was published.")
     post = load(folder / "post.json")
@@ -77,7 +91,7 @@ def main():
     else:
         me = ig("GET", "me", fields="user_id,username"); uid = me["user_id"]
     # A crash after publishing must not cause a double post.
-    recent = ig("GET", f"{uid}/media", fields="id,caption", limit=5).get("data", [])
+    recent = ig("GET", f"{uid}/media", fields="id,caption", limit=10).get("data", [])
     if not any((m.get("caption") or "").strip() == text for m in recent):
         label, main_id = ai_label(post), None
         if (folder / "reel.mp4").exists():
@@ -97,7 +111,7 @@ def main():
             main_id = ig("POST", f"{uid}/media", media_type="CAROUSEL", children=",".join(kids), caption=text, **label)["id"]; wait(main_id)
         media_id = ig("POST", f"{uid}/media_publish", creation_id=main_id)["id"]
     else: media_id = next(m.get("id") for m in recent if (m.get("caption") or "").strip() == text)
-    log.append({"date": day.isoformat(), "pillar": post["pillar"], "style": post["style"], "topic": post.get("topic", ""),
+    log.append({"date": day.isoformat(), "time": now().isoformat(timespec="seconds"), "pillar": post["pillar"], "style": post["style"], "topic": post.get("topic", ""),
                 "hook": post["slides"][0], "sources": post.get("sources", []), "folder": rel, "kind": kind, "media_id": media_id,
                 **({"music": music.name(song), "music_id": song["audio_id"]} if song else {})})
     save(LOG, log)

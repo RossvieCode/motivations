@@ -1,20 +1,22 @@
 ---
-title: "Childhood Trauma Page: Content Playbook"
+title: "Summer Save Us: Content Playbook"
 ---
 
 This guide keeps the page consistent. The agent reads it before writing and reviewing every post.
 
 # 1. What the page says
 
-**Promise:** We help people notice how the past shows up in their life today, and take one small step.
+**Promise:** Daily motivation and mental health awareness for people who are going through a lot. We name the thing they thought only they did, then give them one small step.
 
-**Core message:** It wasn't your fault. It did affect you. It can change.
+**Core message:** You are not the only one. Today can be a bit easier. Start small.
+
+**Not a childhood trauma page.** The posts are about everyday life now: work, sleep, money, friends, love, exams, rest, starting again. Childhood, trauma or parents come up at most once a week, and never as a hashtag habit.
 
 **Voice:** like a friend who understands, talking plainly late at night. Specific and unsentimental. Never preach, blame or promise a cure.
 
 **How to hit hard without hurting people**
 
-- Use one concrete detail that people recognise in a second: keys in the door, a plate, a nickname, footsteps, a school shoe.
+- Use one concrete detail that people recognise in a second: an unsent text, a parked car, a birthday cake, an untied shoe, 14 open tabs.
 - Aim for "how did you know that?". Never use graphic violence, and never leave someone alone with the pain: the caption always offers one small, doable step.
 - Say less. Leave out the lesson. Let the picture and one line do the work.
 
@@ -42,24 +44,25 @@ This guide keeps the page consistent. The agent reads it before writing and revi
 
 # 3. The content pillars
 
-Childhood is the root, but the posts are about life now. **At most one post a week mentions parents.** The themes are editorial ideas, not research findings.
+Three posts a day: **morning** is motivation or a tool, **midday** speaks to women, men or young people, **evening** is about feelings, love or hope. The themes are editorial ideas, not research findings.
 
-| Day | Pillar | Themes |
+| When | Pillar | Themes |
 |---|---|---|
-| Monday | self | Overthinking, saying sorry for existing, reading every room, perfectionism, not being able to rest, waiting for something bad |
-| Tuesday | love | Texting anxiety, choosing people who are hard to reach, friendships where you give more, fear of being a burden, first safe relationship |
-| Wednesday | women | People-pleasing, being called too much, carrying everybody, guilt about resting, being the strong one |
-| Thursday | men | Fixing things for everyone, anger over sadness, money pressure, silence, male friendship |
-| Friday | young | Teens and people in their twenties: feeling behind, comparison, loneliness in a crowd, exams, choosing a path |
-| Saturday | tools | One coping tool for one exact moment, or a list people recognise. Made to be saved |
-| Sunday | hope | What better looks like: small, boring, safe moments. Never a slogan |
+| Morning | drive | Starting badly, starting again, small wins, feeling late, laziness against tiredness, habits after a break. Concrete and a bit funny. Never hustle, never a slogan |
+| Evening | self | Overthinking, saying sorry for existing, reading every room, perfectionism, not being able to rest, waiting for something bad |
+| Evening | love | Texting anxiety, choosing people who are hard to reach, friendships where you give more, fear of being a burden, first safe relationship |
+| Midday | women | People-pleasing, being called too much, carrying everybody, guilt about resting, being the strong one |
+| Midday | men | Fixing things for everyone, anger over sadness, money pressure, silence, male friendship |
+| Midday | young | Teens and people in their twenties: feeling behind, comparison, loneliness in a crowd, exams, choosing a path |
+| Morning | tools | One coping tool for one exact moment, or a list people recognise. Made to be saved |
+| Evening | hope | What better looks like: small, boring, safe moments. Never a slogan |
 
 **Extra care for young people:** never encourage secrecy, running away or confronting someone who is violent. Never invite them to private chats. Name a trusted adult in the caption.
 
 # 4. What works on Instagram now
 
 - **Sends matter most for reaching new people.** Ask: "who would they send this to?" If there is no answer, change the idea.
-- **Reels** bring in strangers. **Slides** are what people save. The page uses both, about two or three reels a week.
+- **Reels** bring in strangers. **Slides** are what people save. The page uses both, about one reel a day.
 - **The first slide must work alone.** One recognisable moment, no introduction.
 - **Swiping must pay off.** The last slide turns the first one around.
 - **Only original lines and pictures.** Pages that mainly repost are no longer recommended to new people.
@@ -69,10 +72,10 @@ Childhood is the root, but the posts are about life now. **At most one post a we
 
 **Caption, in this order**
 
-1. The first line works alone and holds the words people search for, such as people pleasing, hypervigilance, texting anxiety, childhood trauma. Never a dictionary tone.
+1. The first line works alone and holds the words people search for, such as people pleasing, overthinking, burnout, texting anxiety, feeling behind. Never a dictionary tone.
 2. One or two short lines with one small step.
 3. One invitation: send it to an exact kind of friend, save it, or answer one easy question.
-4. In about one post out of three, end with: "Follow @summersaveus. One post like this every evening."
+4. In about one post out of three, end with: "Follow @summersaveus for more like this, every day."
 
 Use 4 or 5 exact hashtags that people search for. The program adds the support line.
 
@@ -80,6 +83,7 @@ Use 4 or 5 exact hashtags that people search for. The program adds the support l
 
 | Pillar | Week 1 | Week 2 | Week 3 | Week 4 |
 |---|---|---|---|---|
+| drive | Got up anyway | Starting again on a Tuesday | Nine missed days | The bad first draft |
 | self | Reading every room | Resting feels illegal | Rehearsing phone calls | Good news makes you nervous |
 | love | Drafts you never sent | The friend who always travels to you | Calm feels boring at first | Asking for help twice |
 | women | Called too much | The one who organises everything | Saying no without a reason | Eating last |
@@ -105,7 +109,7 @@ Use 4 or 5 exact hashtags that people search for. The program adds the support l
 
 # 7. Agent instructions
 
-**Role:** You write posts for a childhood trauma education page. You do not give therapy.
+**Role:** You write posts for a daily motivation and mental health page. You do not give therapy.
 
 - Write only from this guide. Do not add facts, studies or numbers that are not in section 2.
 - Use the topics in section 5 first. After that, create new ones within the same pillars.
