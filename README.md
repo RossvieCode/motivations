@@ -62,9 +62,13 @@ At platform.claude.com, add a small credit, set a monthly spend limit and create
 
 After 10 posts with at least 50 reach, looks that people send and save come up more often, and the writer sees which ideas worked. It is told never to become more graphic to get reach.
 
+## Free mode
+
+Without `ANTHROPIC_API_KEY`, the agent publishes the prepared posts in `bank/`, one a day, and writes nothing new. No post repeats within 60 days. Add the key at any time to switch on new posts.
+
 ## Later
 
-- **Stop everything:** set `PAUSED` to `true`.
+- **Stop everything:** set `PAUSED` to `true`. Manual runs of the weekly job and test-only runs still work while paused.
 - **Remove an upcoming post:** delete its folder in `posts/`.
 - **Change topics or voice:** edit `agent/guide.md`.
 - **Something failed:** GitHub emails you, if Actions notifications are on.

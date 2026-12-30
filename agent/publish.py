@@ -33,7 +33,8 @@ def pick(day, log):
     if (folder / "post.json").exists() and (folder / "1.jpg").exists(): return folder
     since = (day - dt.timedelta(days=60)).isoformat()
     used = {e["folder"] for e in log if e["date"] >= since}
-    for f in sorted(BANK.glob(f"{PILLARS[day.weekday()]}*/post.json")):
+    todays = sorted(BANK.glob(f"{PILLARS[day.weekday()]}*/post.json"))
+    for f in todays + [f for f in sorted(BANK.glob("*/post.json")) if f not in todays]:
         if (f.parent / "1.jpg").exists() and f.parent.relative_to(ROOT).as_posix() not in used: return f.parent
     return None
 
@@ -49,7 +50,11 @@ def main():
     text, rel = caption(post), folder.relative_to(ROOT).as_posix()
     urls = [f"{os.environ['IMAGE_BASE'].rstrip('/')}/{rel}/{i+1}.jpg" for i in range(len(post["slides"]))]
     if os.getenv("DRY_RUN") == "true":
-        return print("TEST ONLY, nothing published.\n\n" + "\n".join(post["slides"]) + f"\n\n{text}\n\n" + "\n".join(urls)
+        if meta.unified(): name = ig("GET", meta.account_id(), fields="username").get("username")
+        else: name = ig("GET", "me", fields="user_id,username").get("username")
+        missing = [u for u in urls if requests.head(u, timeout=60).status_code != 200] if os.getenv("CHECK_IMAGES") == "true" else []
+        if missing: raise SystemExit(f"These images cannot be loaded: {missing}")
+        return print(f"Connected to @{name}.\nTEST ONLY, nothing published.\n\n" + "\n".join(post["slides"]) + f"\n\n{text}\n\n" + "\n".join(urls)
                      + ("\nWill go out as a reel." if (folder / "reel.mp4").exists() else ""))
 
     kind = "slides"

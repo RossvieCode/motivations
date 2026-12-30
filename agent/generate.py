@@ -97,6 +97,9 @@ def main():
         if f.parent.name < old: f.unlink()
     for f in sorted(BANK.glob("*/post.json")):
         if not (f.parent / "1.jpg").exists(): draw(load(f), f.parent)
+    if not os.getenv("ANTHROPIC_API_KEY"):
+        ready = sum((f.parent / "1.jpg").exists() for f in BANK.glob("*/post.json"))
+        return print(f"Free mode: no Claude key, so no new posts were written. {ready} prepared posts are ready in bank/.")
     days = [today() + dt.timedelta(days=i) for i in range(1, 8)]
     todo = {d.isoformat(): PILLARS[d.weekday()] for d in days if not (POSTS / d.isoformat() / "post.json").exists()}
     log = load(LOG, [])

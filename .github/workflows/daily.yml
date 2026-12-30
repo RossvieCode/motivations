@@ -13,7 +13,7 @@ permissions:
 concurrency: instagram-agent
 jobs:
   publish:
-    if: vars.PAUSED != 'true'
+    if: vars.PAUSED != 'true' || inputs.test_only == true
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -30,6 +30,7 @@ jobs:
           PAGE_LANGUAGE: ${{ vars.PAGE_LANGUAGE }}
           AI_LABEL: ${{ vars.AI_LABEL }}
           DRY_RUN: ${{ inputs.test_only }}
+          CHECK_IMAGES: "true"
         run: python agent/publish.py
       - name: Save the log
         run: |

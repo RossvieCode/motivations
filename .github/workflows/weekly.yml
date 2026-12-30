@@ -8,7 +8,7 @@ permissions:
 concurrency: instagram-agent
 jobs:
   write:
-    if: vars.PAUSED != 'true'
+    if: vars.PAUSED != 'true' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -39,7 +39,7 @@ jobs:
       - name: Email me if a post was rejected
         run: if [ -f .held ]; then echo "Rejected dates:"; cat .held; exit 1; fi
   token:
-    if: vars.PAUSED != 'true'
+    if: vars.PAUSED != 'true' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
