@@ -5,7 +5,7 @@ import meta
 
 MOODS = {"crt": "dark ambient synth instrumental", "message": "sad piano instrumental", "vhs": "nostalgic melancholy instrumental", "typewriter": "soft piano instrumental"}
 # These titles do not belong on a page for vulnerable people.
-AVOID = re.compile(r"suicid|kill|dead|death|\bdie\b|dying|blood|murder|drug|cocaine|drunk|sex|naked|hate|bitch|fuck|revenge|christmas|remix|party", re.I)
+AVOID = re.compile(r"suicid|kill|dead|death|\bdie\b|dying|blood|murder|drug|cocaine|drunk|sex|naked|hate|bitch|fuck|revenge|christmas|remix|party|good vibes|happy|fun\b|dance", re.I)
 
 
 def search(query):
@@ -26,7 +26,7 @@ def pick(post, used=()):
     """The first track that fits the mood and was not used recently. Returns None if Meta offers nothing."""
     try:
         for q in dict.fromkeys([post.get("music") or MOODS.get(post["style"], "calm instrumental"), "calm piano instrumental"]):
-            for t in search(q):
+            for t in sorted(search(q), key=lambda t: t.get("title") != post.get("track")):      # the chosen track first
                 if t["audio_id"] not in used: return t
     except Exception as e: print(f"No music from Meta, keeping the built-in sound. {e if isinstance(e, RuntimeError) else type(e).__name__}")
     return None
