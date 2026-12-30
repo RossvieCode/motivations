@@ -17,15 +17,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { ref: "${{ github.ref_name }}" }
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - run: pip install -q -r requirements.txt
       - name: Publish
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || '17841416527272886' }}
           IMAGE_BASE: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
           PAGE_LANGUAGE: ${{ vars.PAGE_LANGUAGE }}
           AI_LABEL: ${{ vars.AI_LABEL }}

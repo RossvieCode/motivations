@@ -12,15 +12,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { ref: "${{ github.ref_name }}" }
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - run: pip install -q -r requirements.txt
       - name: Read last posts' numbers
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || '17841416527272886' }}
         run: python agent/learn.py
       - name: Write, check and draw the posts
         env:
@@ -33,8 +33,7 @@ jobs:
         run: |
           git config user.name "page-agent"
           git config user.email "page-agent@users.noreply.github.com"
-          git add -A posts bank library
-          [ -f log.json ] && git add log.json
+          git add -A
           git diff --cached --quiet || (git commit -m "Posts for the week" && git pull --rebase -q && git push)
       - name: Email me if a post was rejected
         run: if [ -f .held ]; then echo "Rejected dates:"; cat .held; exit 1; fi
@@ -42,14 +41,14 @@ jobs:
     if: vars.PAUSED != 'true' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with: { ref: "${{ github.ref_name }}" }
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - run: pip install -q requests
-      - name: Renew the Instagram token
+      - name: Check the Instagram token
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          IG_USER_ID: ${{ vars.IG_USER_ID || '17841416527272886' }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: python agent/refresh_token.py

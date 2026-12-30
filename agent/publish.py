@@ -50,7 +50,7 @@ def main():
     text, rel = caption(post), folder.relative_to(ROOT).as_posix()
     urls = [f"{os.environ['IMAGE_BASE'].rstrip('/')}/{rel}/{i+1}.jpg" for i in range(len(post["slides"]))]
     if os.getenv("DRY_RUN") == "true":
-        if meta.unified(): name = ig("GET", meta.account_id(), fields="username").get("username")
+        if meta.unified(): name = meta.username()
         else: name = ig("GET", "me", fields="user_id,username").get("username")
         missing = [u for u in urls if requests.head(u, timeout=60).status_code != 200] if os.getenv("CHECK_IMAGES") == "true" else []
         if missing: raise SystemExit(f"These images cannot be loaded: {missing}")
