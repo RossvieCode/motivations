@@ -10,6 +10,10 @@ on:
         description: "Test only (do not publish)"
         type: boolean
         default: true
+      post:
+        description: "Optional: the name of one prepared post, such as men-14"
+        type: string
+        default: ""
       timer:
         description: "Started by a timer: keep to the three daily slots"
         type: boolean
@@ -36,6 +40,7 @@ jobs:
           PAGE_LANGUAGE: ${{ vars.PAGE_LANGUAGE }}
           DRY_RUN: ${{ inputs.test_only }}
           CHECK_IMAGES: "true"
+          POST: ${{ inputs.post }}
           MANUAL: ${{ github.event_name == 'workflow_dispatch' && inputs.timer != true }}
         run: python agent/publish.py
       - name: Save the log

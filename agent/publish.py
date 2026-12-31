@@ -37,6 +37,7 @@ def pick(day, log):
     bank = [BANK / n for n in names] + [f.parent for f in sorted(BANK.glob("*/post.json")) if f.parent.name not in names]
     hour = now().hour; fits = THEMES[0 if hour < 12 else 1 if hour < 17 else 2]
     ready += sorted(bank, key=lambda f: f.name.split("-")[0] not in fits)      # morning posts in the morning, and so on
+    if os.getenv("POST"): ready = [f for f in ready if f.name == os.environ["POST"]]      # a post chosen by hand
     for f in ready:
         if not (f / "post.json").exists() or not (f / "1.jpg").exists() or f.relative_to(ROOT).as_posix() in used: continue
         if load(f / "post.json").get("on", day.isoformat()) == day.isoformat(): return f      # "on" ties a post to one date
@@ -50,7 +51,7 @@ def too_soon(day, log):
     if os.getenv("MANUAL") == "true": return None
     if done >= sum((t.hour, t.minute) >= s for s in SLOTS): return "This slot's post is already out."
     last = next((e["time"] for e in reversed(log) if e.get("time")), None)
-    if last and (t - dt.datetime.fromisoformat(last)).total_seconds() < 9000: return "The last post is less than 2.5 hours old, so this one is skipped."
+    if last and (t - dt.datetime.fromisoformat(last)).total_seconds() < 7200: return "The last post is less than 2 hours old, so this one is skipped."
     return None
 
 
