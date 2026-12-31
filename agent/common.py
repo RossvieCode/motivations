@@ -5,7 +5,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 POSTS, BANK, LOG = ROOT / "posts", ROOT / "bank", ROOT / "log.json"
 TZ = ZoneInfo(os.getenv("PAGE_TIMEZONE") or "Africa/Kigali")
 # Three posts a day: morning, midday, evening (Kigali time). GitHub may start them later, never earlier.
-SLOTS = [(7, 7), (12, 37), (19, 7)]
+SLOTS = [(7, 7), (12, 7), (19, 7)]
 # Which prepared posts suit which slot.
 THEMES = [("drive", "tools"), ("women", "men", "young"), ("hope", "self", "love")]
 # What each slot is about, Monday first.
