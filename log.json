@@ -47,5 +47,17 @@
     "media_id": "18107054228419726",
     "music": "Snowfall by Marshall Watson",
     "music_id": "750806883432704"
+  },
+  {
+    "date": "2026-12-31",
+    "time": "2026-12-31T19:14:09+02:00",
+    "pillar": "hope",
+    "style": "summer",
+    "topic": "The last night of the year",
+    "hook": "I hope this year leaves quietly.",
+    "sources": [],
+    "folder": "bank/hope-20",
+    "kind": "slides",
+    "media_id": "17914945866672303"
   }
 ]
