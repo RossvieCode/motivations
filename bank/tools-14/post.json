@@ -1,6 +1,6 @@
 {
   "pillar": "tools",
-  "style": "card",
+  "style": "plain",
   "topic": "After an argument",
   "slides": [
     "The argument is over and you're still having it.",
@@ -16,6 +16,7 @@
     "#emotionalregulation",
     "#friendship"
   ],
-  "alt": "Text post. It reads: The argument is over and you're still having it. Move for ten minutes. Stairs, dishes, a walk. Write what hurt in one line. Start with \"I felt\". Write your part in one line too. Even a small part. Go back with both lines. Read your part first.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: The argument is over and you're still having it. Move for ten minutes. Stairs, dishes, a walk. Write what hurt in one line. Start with \"I felt\". Write your part in one line too. Even a small part. Go back with both lines. Read your part first.",
+  "sources": [],
+  "pair": "butter"
 }

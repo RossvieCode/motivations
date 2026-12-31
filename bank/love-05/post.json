@@ -1,10 +1,12 @@
 {
   "pillar": "love",
-  "style": "dictionary",
+  "style": "plain",
   "topic": "Boring or safe",
   "slides": [
-    "boring\nwhat calm feels like when you're used to chaos",
-    "safe\nwhat you call it a few months later"
+    "If you're used to chaos, calm can feel boring.",
+    "Give it a few months.",
+    "You might start calling it safe.",
+    "I hope you stay long enough to find out."
   ],
   "caption": "Healthy relationships can feel strange at first if you're used to waiting by the phone.\n\nBefore you leave because it's too quiet, ask: am I bored, or am I just not worried?\n\nSend this to the friend who only likes complicated people.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#friendship",
     "#overthinking"
   ],
-  "alt": "Text post. It reads: boring what calm feels like when you're used to chaos safe what you call it a few months later",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: If you're used to chaos, calm can feel boring. Give it a few months. You might start calling it safe. I hope you stay long enough to find out.",
+  "sources": [],
+  "pair": "butter"
 }

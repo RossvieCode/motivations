@@ -1,10 +1,11 @@
 {
   "pillar": "self",
-  "style": "highlight",
+  "style": "plain",
   "topic": "Waiting for something bad",
   "slides": [
-    "She was waiting for something to go wrong,",
-    "and the whole good evening went past behind her."
+    "You were waiting for something to go wrong.",
+    "It was a good evening.",
+    "I hope you catch the end of it."
   ],
   "caption": "Anxiety can make a good day feel suspicious.\n\nWhen you catch yourself waiting for the bad part, find one thing you can hear right now. Stay with it for a few breaths.\n\nDo you do this too?\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#mentalhealthawareness",
     "#selfawareness"
   ],
-  "alt": "Text post. It reads: She was waiting for something to go wrong, and the whole good evening went past behind her.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You were waiting for something to go wrong. It was a good evening. I hope you catch the end of it.",
+  "sources": [],
+  "pair": "sky"
 }

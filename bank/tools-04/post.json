@@ -1,13 +1,13 @@
 {
   "pillar": "tools",
-  "style": "card",
+  "style": "plain",
   "topic": "When you can't start",
   "slides": [
     "You've been staring at it for an hour.",
-    "Say the first move out loud. Make it silly small: open the file.",
-    "Set a timer for ten minutes. Phone in another room.",
-    "Do it badly on purpose. You can fix bad. You can't fix blank.",
-    "When it rings, choose: ten more, or stop. Both are allowed."
+    "Say the first step out loud. Make it tiny: open the file.",
+    "Set a timer for ten minutes. Put the phone in another room.",
+    "Do it badly. You can fix it later.",
+    "When it rings, do ten more or stop. Both are allowed."
   ],
   "caption": "How to start when you have no motivation: make the first step embarrassing.\n\nSave this for the task you've moved to tomorrow since Monday.\n\nWhich task is it?\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -16,6 +16,7 @@
     "#studytips",
     "#mentalhealthtips"
   ],
-  "alt": "Text post. It reads: You've been staring at it for an hour. Say the first move out loud. Make it silly small: open the file. Set a timer for ten minutes. Phone in another room. Do it badly on purpose. You can fix bad. You can't fix blank. When it rings, choose: ten more, or stop. Both are allowed.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You've been staring at it for an hour. Say the first step out loud. Make it tiny: open the file. Set a timer for ten minutes. Put the phone in another room. Do it badly. You can fix it later. When it rings, do ten more or stop. Both are allowed.",
+  "sources": [],
+  "pair": "olive"
 }

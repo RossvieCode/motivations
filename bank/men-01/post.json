@@ -1,10 +1,12 @@
 {
   "pillar": "men",
-  "style": "stamp",
+  "style": "plain",
   "topic": "When something breaks",
   "slides": [
-    "EVERYONE CALLS HIM WHEN SOMETHING BREAKS.",
-    "NOBODY ASKS WHAT BROKE HIM."
+    "Everyone calls him when something breaks.",
+    "Nobody asks how he is.",
+    "Call him today with nothing to fix.",
+    "I hope he tells you the truth."
   ],
   "caption": "Men's mental health usually gets one question: \"You good?\" And he says yes.\n\nCall him today with nothing for him to fix. Ask what kind of week he had, then stay quiet long enough to hear it.\n\nSend this to the one who fixes everything.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#brotherhood",
     "#mentalhealthawareness"
   ],
-  "alt": "Text post. It reads: EVERYONE CALLS HIM WHEN SOMETHING BREAKS. NOBODY ASKS WHAT BROKE HIM.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: Everyone calls him when something breaks. Nobody asks how he is. Call him today with nothing to fix. I hope he tells you the truth.",
+  "sources": [],
+  "pair": "forest"
 }

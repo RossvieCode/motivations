@@ -1,11 +1,13 @@
 {
   "pillar": "young",
-  "style": "typewriter",
+  "style": "reel",
   "topic": "Questions adults ask",
   "slides": [
-    "Questions adults asked me today:",
-    "What are you studying?\nWhat will you do with that?\nWhat's your plan after?",
-    "Question I needed:\n\nHave you eaten?"
+    "Questions adults asked you today:",
+    "What are you studying?",
+    "What will you do with that?",
+    "What's your plan after?",
+    "I hope someone also asked if you've eaten."
   ],
   "caption": "Pressure about the future usually arrives as a friendly question.\n\nYou can answer: \"I'm working it out. How was it for you at my age?\" People love that one. If the pressure gets heavy, tell an adult who listens.\n\nAdults: send this to a young person, then ask the last question.",
   "hashtags": [
@@ -14,7 +16,8 @@
     "#youngadults",
     "#comparison"
   ],
-  "alt": "Text post. It reads: Questions adults asked me today: What are you studying? What will you do with that? What's your plan after? Question I needed:  Have you eaten?",
+  "alt": "Text on a flat colour. It reads: Questions adults asked you today: What are you studying? What will you do with that? What's your plan after? I hope someone also asked if you've eaten.",
   "sources": [],
-  "music": "soft piano instrumental"
+  "music": "soft piano instrumental",
+  "pair": "butter"
 }

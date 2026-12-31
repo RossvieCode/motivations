@@ -1,10 +1,12 @@
 {
   "pillar": "drive",
-  "style": "highlight",
+  "style": "plain",
   "topic": "A terrible first page",
   "slides": [
-    "The first page was terrible,",
-    "which is how she knew there was going to be a second."
+    "Your first try can be terrible.",
+    "Terrible things can be fixed.",
+    "Things you never made can't.",
+    "I hope you make a bad one today."
   ],
   "caption": "Perfectionism wants the good version first. That's usually why there's no version.\n\nMake a terrible one today and give it a silly file name.\n\nSend this to a friend who is \"still planning\".\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#smallsteps",
     "#keepgoing"
   ],
-  "alt": "Text post. It reads: The first page was terrible, which is how she knew there was going to be a second.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: Your first try can be terrible. Terrible things can be fixed. Things you never made can't. I hope you make a bad one today.",
+  "sources": [],
+  "pair": "ink"
 }

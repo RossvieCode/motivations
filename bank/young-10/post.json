@@ -1,10 +1,11 @@
 {
   "pillar": "young",
-  "style": "dictionary",
+  "style": "plain",
   "topic": "Cringe or brave",
   "slides": [
-    "cringe\nwhat they call you for enjoying something",
-    "brave\nwhat it takes to keep doing it"
+    "They call it cringe.",
+    "You love it.",
+    "I hope you keep doing it where they can see."
   ],
   "caption": "Fear of being judged has quietly ended a lot of hobbies.\n\nDo the thing you like for half an hour today, badly and without posting it. If people are being cruel about it, tell an adult you trust.\n\nWhat do you love that's a bit cringe?",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#youngadults",
     "#comparison"
   ],
-  "alt": "Text post. It reads: cringe what they call you for enjoying something brave what it takes to keep doing it",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: They call it cringe. You love it. I hope you keep doing it where they can see.",
+  "sources": [],
+  "pair": "tomato"
 }

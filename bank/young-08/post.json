@@ -1,10 +1,11 @@
 {
   "pillar": "young",
-  "style": "stamp",
+  "style": "plain",
   "topic": "Walking around at break",
   "slides": [
-    "YOU WALKED AROUND AT BREAK SO YOU'D LOOK BUSY.",
-    "SO DID SOMEONE ELSE."
+    "You walked around at break so you'd look busy.",
+    "Somebody else was doing the same.",
+    "I hope you sit next to each other tomorrow."
   ],
   "caption": "Loneliness at school has a walking route.\n\nTomorrow, sit near one other person who's alone. \"Is this free?\" is a full conversation starter. If every day feels like this, tell a teacher or an adult you trust.\n\nDid you have a route too?",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#youngadults",
     "#comparison"
   ],
-  "alt": "Text post. It reads: YOU WALKED AROUND AT BREAK SO YOU'D LOOK BUSY. SO DID SOMEONE ELSE.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You walked around at break so you'd look busy. Somebody else was doing the same. I hope you sit next to each other tomorrow.",
+  "sources": [],
+  "pair": "tomato"
 }

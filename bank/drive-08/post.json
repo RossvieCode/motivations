@@ -1,11 +1,12 @@
 {
   "pillar": "drive",
-  "style": "crt",
+  "style": "reel",
   "topic": "Do it badly",
   "slides": [
-    "DO IT BADLY",
-    "DO IT FOR TEN MINUTES",
-    "THAT'S MORE THAN YESTERDAY"
+    "Do it badly.",
+    "Do it for ten minutes.",
+    "That's ten more than yesterday.",
+    "I hope you surprise yourself and stay for eleven."
   ],
   "caption": "Procrastination and perfectionism are often the same person in two jackets.\n\nTen minutes, bad version, timer on. You can fix it later.\n\nWhat have you been putting off this week?",
   "hashtags": [
@@ -14,7 +15,8 @@
     "#smallsteps",
     "#keepgoing"
   ],
-  "alt": "Text post. It reads: DO IT BADLY DO IT FOR TEN MINUTES THAT'S MORE THAN YESTERDAY",
+  "alt": "Text on a flat colour. It reads: Do it badly. Do it for ten minutes. That's ten more than yesterday. I hope you surprise yourself and stay for eleven.",
   "sources": [],
-  "music": "dark ambient synth instrumental"
+  "music": "dark ambient synth instrumental",
+  "pair": "olive"
 }

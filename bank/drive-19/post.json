@@ -1,10 +1,12 @@
 {
   "pillar": "drive",
-  "style": "paint",
+  "style": "plain",
   "topic": "What if it goes wrong",
   "slides": [
-    "WHAT IF IT GOES WRONG?",
-    "THEN YOU'LL BE HOME BY SIX, A BIT ANNOYED."
+    "What if it goes wrong?",
+    "You'll be disappointed, and home by six.",
+    "You've been disappointed before. You know the way back.",
+    "I hope you go anyway."
   ],
   "caption": "Anxious thoughts stop at \"what if\" and never finish the sentence.\n\nFinish it. Write what would really happen the hour after, and what you'd do about it.\n\nSend this to someone with a scary thing this week.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#smallsteps",
     "#keepgoing"
   ],
-  "alt": "Text post. It reads: WHAT IF IT GOES WRONG? THEN YOU'LL BE HOME BY SIX, A BIT ANNOYED.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: What if it goes wrong? You'll be disappointed, and home by six. You've been disappointed before. You know the way back. I hope you go anyway.",
+  "sources": [],
+  "pair": "olive"
 }

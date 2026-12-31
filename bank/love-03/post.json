@@ -1,10 +1,11 @@
 {
   "pillar": "love",
-  "style": "stamp",
+  "style": "plain",
   "topic": "Always first to text",
   "slides": [
-    "YOU ALWAYS TEXT FIRST.",
-    "YOU'RE SCARED TO FIND OUT WHAT HAPPENS IF YOU DON'T."
+    "You always text first.",
+    "You're scared to find out what happens if you don't.",
+    "I hope someone calls you before you pick up the phone."
   ],
   "caption": "One-sided friendships are quiet about it. You only notice when you get tired.\n\nTry saying it plainly: \"I'd love it if you called me sometimes.\" The answer will tell you a lot.\n\nHow many people in your life call you first?",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#friendship",
     "#overthinking"
   ],
-  "alt": "Text post. It reads: YOU ALWAYS TEXT FIRST. YOU'RE SCARED TO FIND OUT WHAT HAPPENS IF YOU DON'T.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You always text first. You're scared to find out what happens if you don't. I hope someone calls you before you pick up the phone.",
+  "sources": [],
+  "pair": "tomato"
 }

@@ -1,10 +1,12 @@
 {
   "pillar": "hope",
-  "style": "stamp",
+  "style": "plain",
   "topic": "A funny story",
   "slides": [
-    "THIS USED TO MAKE YOU CRY.",
-    "TODAY YOU TOLD IT AS A FUNNY STORY."
+    "This used to make you cry.",
+    "Today you told it as a funny story.",
+    "I hope the other heavy things get lighter too.",
+    "And if they don't yet, I hope you're not alone with them."
   ],
   "caption": "Some hard things turn into stories with time. Others stay hard, and you don't have to make them funny.\n\nNotice one that got lighter.\n\nSend this to the person who heard the first version.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#littlethings",
     "#slowliving"
   ],
-  "alt": "Text post. It reads: THIS USED TO MAKE YOU CRY. TODAY YOU TOLD IT AS A FUNNY STORY.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: This used to make you cry. Today you told it as a funny story. I hope the other heavy things get lighter too. And if they don't yet, I hope you're not alone with them.",
+  "sources": [],
+  "pair": "cobalt"
 }

@@ -1,9 +1,13 @@
 {
   "pillar": "tools",
-  "style": "list",
+  "style": "plain",
   "topic": "Instead of, try",
   "slides": [
-    "INSTEAD OF | TRY\nJust be positive | That sounds heavy\nOthers have it worse | I'm glad you told me\nHave you tried yoga? | Advice, or just ears?\nLet me know | I'm bringing food at six"
+    "What to say when someone is struggling:",
+    "Instead of \"be positive\":\n\n\"That sounds heavy.\"",
+    "Instead of \"others have it worse\":\n\n\"I'm glad you told me.\"",
+    "Instead of \"have you tried yoga?\":\n\n\"Do you want advice, or just company?\"",
+    "Instead of \"let me know\":\n\n\"I'm bringing food at six.\""
   ],
   "caption": "What to say to someone who is struggling, when your mind goes blank.\n\nSave this. You'll need it at a strange hour.\n\nWhat's the best thing anyone said to you on a bad day?",
   "hashtags": [
@@ -12,6 +16,7 @@
     "#friendship",
     "#communication"
   ],
-  "alt": "Text post. It reads: INSTEAD OF | TRY Just be positive | That sounds heavy Others have it worse | I'm glad you told me Have you tried yoga? | Advice, or just ears? Let me know | I'm bringing food at six",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: What to say when someone is struggling: Instead of \"be positive\":  \"That sounds heavy.\" Instead of \"others have it worse\":  \"I'm glad you told me.\" Instead of \"have you tried yoga?\":  \"Do you want advice, or just company?\" Instead of \"let me know\":  \"I'm bringing food at six.\"",
+  "sources": [],
+  "pair": "cobalt"
 }

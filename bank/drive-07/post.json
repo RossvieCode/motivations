@@ -1,10 +1,12 @@
 {
   "pillar": "drive",
-  "style": "dictionary",
+  "style": "plain",
   "topic": "Lazy or tired",
   "slides": [
-    "lazy\nwhat you call yourself on four hours of sleep",
-    "tired\nwhat you would call anyone else"
+    "You call yourself lazy.",
+    "You slept four hours.",
+    "If it were a friend, you'd say they were tired.",
+    "I hope you speak to yourself like that friend."
   ],
   "caption": "Calling yourself lazy when you're exhausted fixes nothing.\n\nBefore you judge today, ask three things: did I sleep, did I eat, did I stop at all?\n\nSend this to a friend who is hard on themselves.\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#smallsteps",
     "#keepgoing"
   ],
-  "alt": "Text post. It reads: lazy what you call yourself on four hours of sleep tired what you would call anyone else",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You call yourself lazy. You slept four hours. If it were a friend, you'd say they were tired. I hope you speak to yourself like that friend.",
+  "sources": [],
+  "pair": "sky"
 }

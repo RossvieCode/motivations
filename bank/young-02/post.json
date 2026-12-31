@@ -1,12 +1,13 @@
 {
   "pillar": "young",
-  "style": "note",
+  "style": "plain",
   "topic": "Things nobody tells you at 19",
   "slides": [
-    "things nobody tells you at 19:",
-    "most people are guessing",
-    "you can leave the group chat",
-    "being behind is not a real place"
+    "Things nobody tells you at nineteen:",
+    "Most people are guessing.",
+    "You can leave the group chat.",
+    "You can change your mind about what you studied.",
+    "I hope you give yourself more time."
   ],
   "caption": "Feeling behind in your twenties, or before you even get there? Behind who, exactly?\n\nMute one account today that makes you feel late. If it's heavier than that, talk to someone older you trust.\n\nSend this to a friend who is stressed about the future.",
   "hashtags": [
@@ -15,7 +16,7 @@
     "#studentlife",
     "#youngadults"
   ],
-  "alt": "Text post. It reads: things nobody tells you at 19: most people are guessing you can leave the group chat being behind is not a real place",
+  "alt": "Text on a flat colour. It reads: Things nobody tells you at nineteen: Most people are guessing. You can leave the group chat. You can change your mind about what you studied. I hope you give yourself more time.",
   "sources": [],
-  "photo": "car"
+  "pair": "pink"
 }

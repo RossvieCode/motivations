@@ -30,7 +30,7 @@ CHILDHOOD = re.compile(r"childhood|trauma|\bgr[eo]w(?:ing)? up\b|\bas a (?:child
 
 def about_past(post):
     """Childhood, trauma or parents. The page is about life now, so these stay rare."""
-    to = post.get("to", "") if post["style"] == "message" else ""
+    to = post.get("to", "")
     return bool(PARENTS.search(" ".join([*post["slides"], to])) or CHILDHOOD.search(" ".join([*post["slides"], post["caption"], *post["hashtags"]])))
 
 
@@ -43,15 +43,9 @@ def problems(post, recent_hooks=()):
         assert isinstance(post.get("to", ""), str)
     except (KeyError, TypeError, AssertionError):
         return ["wrong structure"]
-    if len(slides) != st["slides"]: out.append(f"the {post['style']} look needs exactly {st['slides']} slides")
+    lo, hi = st["slides"]
+    if not lo <= len(slides) <= hi: out.append(f"the {post['style']} look needs {lo} to {hi} slides")
     out += [f"slide {i} is over {st['max']} characters" for i, s in enumerate(slides, 1) if len(s) > st["max"]]
-    if post["style"] == "dictionary" and any("\n" not in s or not 2 < len(s.split("\n")[0]) <= 11 or " " in s.split("\n")[0].strip() for s in slides):
-        out.append("dictionary slides are one word of at most 11 letters, a line break, then the definition")
-    if post["style"] == "list":
-        rows = slides[0].split("\n")
-        if len(rows) != 5 or any(r.count("|") != 1 for r in rows) or any(len(c.strip()) > (16 if k == 0 else 32) for k, r in enumerate(rows) for c in r.split("|")):
-            out.append("the list needs a title row and 4 item rows, each with one |, titles up to 16 and items up to 32 characters")
-    if post["style"] == "broken" and any(len(l) > 24 for l in slides[0].split("\n")): out.append("broken lines have at most 24 characters")
     if len(cap) > 700: out.append("caption is over 700 characters")
     if len(tags) > 5 or any(not re.fullmatch(r"#\w+", t) for t in tags): out.append("use up to 5 valid hashtags")
     text = "\n".join([*slides, cap, post["alt"], post.get("to", ""), *tags]).replace("’", "'")

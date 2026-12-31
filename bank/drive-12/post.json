@@ -1,11 +1,13 @@
 {
   "pillar": "drive",
-  "style": "crt",
+  "style": "reel",
   "topic": "A full day",
   "slides": [
-    "TODAY'S PLAN",
-    "SHOWER. ONE EMAIL. LUNCH.",
-    "THAT'S A FULL DAY"
+    "A plan for a low day:",
+    "Shower.",
+    "One email.",
+    "Lunch.",
+    "That's enough. I mean it."
   ],
   "caption": "On a low energy day, make the plan smaller before you make yourself feel bad.\n\nWrite three things. If you finish them, stop and call it done.\n\nWhat are your three?",
   "hashtags": [
@@ -14,7 +16,8 @@
     "#smallsteps",
     "#keepgoing"
   ],
-  "alt": "Text post. It reads: TODAY'S PLAN SHOWER. ONE EMAIL. LUNCH. THAT'S A FULL DAY",
+  "alt": "Text on a flat colour. It reads: A plan for a low day: Shower. One email. Lunch. That's enough. I mean it.",
   "sources": [],
-  "music": "hopeful ambient instrumental"
+  "music": "hopeful ambient instrumental",
+  "pair": "tomato"
 }

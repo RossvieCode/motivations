@@ -1,10 +1,12 @@
 {
   "pillar": "hope",
-  "style": "stamp",
+  "style": "plain",
   "topic": "You stopped checking",
   "slides": [
-    "YOU HAVEN'T CHECKED THEIR PAGE IN A WHILE.",
-    "YOU ONLY NOTICED JUST NOW."
+    "You haven't checked their page in a while.",
+    "You only noticed just now.",
+    "That's what getting over it can look like.",
+    "I hope you have a lot of evenings like this."
   ],
   "caption": "Moving on is quiet. You find out by accident.\n\nIf you're still checking every day, move the app off your first screen for a week.\n\nWhat did you stop doing without noticing?\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#lettinggo",
     "#mentalhealthmatters"
   ],
-  "alt": "Text post. It reads: YOU HAVEN'T CHECKED THEIR PAGE IN A WHILE. YOU ONLY NOTICED JUST NOW.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You haven't checked their page in a while. You only noticed just now. That's what getting over it can look like. I hope you have a lot of evenings like this.",
+  "sources": [],
+  "pair": "brown"
 }

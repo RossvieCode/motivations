@@ -1,10 +1,12 @@
 {
   "pillar": "drive",
-  "style": "highlight",
+  "style": "plain",
   "topic": "Nine missed days",
   "slides": [
-    "He had missed nine days in a row,",
-    "so he called it day one and didn't tell anybody."
+    "You missed nine days in a row.",
+    "Today can be day one.",
+    "You don't have to announce it.",
+    "I hope you go quietly and come home proud."
   ],
   "caption": "Building a habit includes the part where you stop for a while.\n\nYou don't owe anyone a restart speech. Do today's bit quietly.\n\nSave this for the next time you fall off.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#smallsteps",
     "#keepgoing"
   ],
-  "alt": "Text post. It reads: He had missed nine days in a row, so he called it day one and didn't tell anybody.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You missed nine days in a row. Today can be day one. You don't have to announce it. I hope you go quietly and come home proud.",
+  "sources": [],
+  "pair": "tomato"
 }

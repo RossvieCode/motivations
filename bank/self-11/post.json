@@ -1,10 +1,11 @@
 {
   "pillar": "self",
-  "style": "paint",
+  "style": "plain",
   "topic": "Why am I like this",
   "slides": [
-    "WHY AM I LIKE THIS?",
-    "BECAUSE IT'S MIDNIGHT. GO TO BED."
+    "Why am I like this?",
+    "It's midnight. That's a question for the morning.",
+    "I hope you sleep."
   ],
   "caption": "Night anxiety asks huge questions when you have the least energy to answer.\n\nPut the question on paper and answer it after breakfast. It's usually smaller by then.\n\nSend this to someone who is still awake.\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#mentalhealthawareness",
     "#selfawareness"
   ],
-  "alt": "Text post. It reads: WHY AM I LIKE THIS? BECAUSE IT'S MIDNIGHT. GO TO BED.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: Why am I like this? It's midnight. That's a question for the morning. I hope you sleep.",
+  "sources": [],
+  "pair": "forest"
 }

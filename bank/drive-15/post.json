@@ -1,12 +1,13 @@
 {
   "pillar": "drive",
-  "style": "message",
+  "style": "reel",
   "topic": "To my alarm",
   "slides": [
-    "i know",
-    "five more minutes",
-    "ok i'm up. don't make it a thing",
-    "same time tomorrow"
+    "To my alarm:",
+    "I know.",
+    "Five more minutes.",
+    "Ok, I'm up.",
+    "I hope everyone else who struggled this morning is up too."
   ],
   "caption": "No motivation in the morning? Make the first goal very low: feet on the floor.\n\nPut your phone where you have to stand up to reach it tonight.\n\nSend this to someone who sets six alarms.",
   "hashtags": [
@@ -15,8 +16,8 @@
     "#smallsteps",
     "#keepgoing"
   ],
-  "alt": "Text post. It reads: i know five more minutes ok i'm up. don't make it a thing same time tomorrow",
+  "alt": "Text on a flat colour. It reads: To my alarm: I know. Five more minutes. Ok, I'm up. I hope everyone else who struggled this morning is up too.",
   "sources": [],
-  "to": "my alarm",
-  "music": "playful light piano instrumental"
+  "music": "playful light piano instrumental",
+  "pair": "forest"
 }

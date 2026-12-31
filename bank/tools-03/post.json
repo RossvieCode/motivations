@@ -1,10 +1,10 @@
 {
   "pillar": "tools",
-  "style": "card",
+  "style": "plain",
   "topic": "When you can't sleep",
   "slides": [
     "It's 3 a.m. and your head won't stop.",
-    "Stop checking the time. Turn the clock or phone face down.",
+    "Turn the clock around. Put the phone face down.",
     "Write the loudest thought on paper. One line is enough.",
     "Still awake? Get up. Sit somewhere dim with something dull.",
     "Go back when your eyes feel heavy. One bad night will pass."
@@ -16,6 +16,7 @@
     "#sleeptips",
     "#anxietyrelief"
   ],
-  "alt": "Text post. It reads: It's 3 a.m. and your head won't stop. Stop checking the time. Turn the clock or phone face down. Write the loudest thought on paper. One line is enough. Still awake? Get up. Sit somewhere dim with something dull. Go back when your eyes feel heavy. One bad night will pass.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: It's 3 a.m. and your head won't stop. Turn the clock around. Put the phone face down. Write the loudest thought on paper. One line is enough. Still awake? Get up. Sit somewhere dim with something dull. Go back when your eyes feel heavy. One bad night will pass.",
+  "sources": [],
+  "pair": "tomato"
 }

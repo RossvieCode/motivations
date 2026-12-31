@@ -1,10 +1,11 @@
 {
   "pillar": "women",
-  "style": "paint",
+  "style": "plain",
   "topic": "Too much",
   "slides": [
-    "SHE'S TOO MUCH.",
-    "FOR WHO? SHE WAS SEVEN."
+    "She's too much.",
+    "She was seven.",
+    "I hope she gets loud again."
   ],
   "caption": "Loud, curious, crying, singing at the table. That's a seven year old.\n\nWhat did they call too much about you? Say it in the comments like it's a good thing.",
   "hashtags": [
@@ -12,6 +13,7 @@
     "#innerchild",
     "#childhoodtrauma"
   ],
-  "alt": "Text post. It reads: SHE'S TOO MUCH. FOR WHO? SHE WAS SEVEN.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: She's too much. She was seven. I hope she gets loud again.",
+  "sources": [],
+  "pair": "brown"
 }

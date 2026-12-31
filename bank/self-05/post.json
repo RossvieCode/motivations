@@ -1,10 +1,12 @@
 {
   "pillar": "self",
-  "style": "broken",
+  "style": "plain",
   "topic": "Fourteen tabs",
   "slides": [
-    "you finally\nsit down\n\nand your brain\nopens 14 tabs",
-    "close one\n\njust one\n\nthe rest\ncan load\ntomorrow"
+    "You finally sit down.",
+    "Your brain opens fourteen tabs.",
+    "Close one.",
+    "I hope the rest can wait until morning."
   ],
   "caption": "Racing thoughts love the first quiet minute of the day.\n\nWrite every open tab on paper. Circle one you can deal with now. The paper holds the others.\n\nSave this for tonight.\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#mentalhealthawareness",
     "#selfawareness"
   ],
-  "alt": "Text post. It reads: you finally sit down  and your brain opens 14 tabs close one  just one  the rest can load tomorrow",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You finally sit down. Your brain opens fourteen tabs. Close one. I hope the rest can wait until morning.",
+  "sources": [],
+  "pair": "butter"
 }

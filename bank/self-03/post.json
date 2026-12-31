@@ -1,13 +1,13 @@
 {
   "pillar": "self",
-  "style": "vhs",
+  "style": "reel",
   "topic": "Listening for keys",
   "slides": [
     "He was home by six every night.",
     "You could read his mood from the sound of his keys.",
-    "Quiet keys, good night.",
-    "Loud keys, homework in your room.",
-    "You're grown. You still listen for keys."
+    "You're grown now.",
+    "You still listen for keys.",
+    "I hope your own door sounds different."
   ],
   "caption": "Hypervigilance starts with small things, like the sound of keys.\n\nYour body learned that sound to keep you safe. Next time a noise makes you freeze, look around and name where you are now.\n\nWhat sound do you still listen for?\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -16,9 +16,9 @@
     "#cptsd",
     "#traumahealing"
   ],
-  "alt": "Text post. It reads: He was home by six every night. You could read his mood from the sound of his keys. Quiet keys, good night. Loud keys, homework in your room. You're grown. You still listen for keys.",
+  "alt": "Text on a flat colour. It reads: He was home by six every night. You could read his mood from the sound of his keys. You're grown now. You still listen for keys. I hope your own door sounds different.",
   "sources": [],
-  "photo": "hallway",
   "music": "dark ambient synth instrumental",
-  "track": "Glimmers"
+  "track": "Glimmers",
+  "pair": "tomato"
 }

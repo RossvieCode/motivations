@@ -1,21 +1,22 @@
 {
   "pillar": "tools",
-  "style": "card",
+  "style": "plain",
   "topic": "How to ask for help",
   "slides": [
     "You need help and don't know how to say it.",
     "Pick one person. Someone who usually listens.",
     "Copy this: \"I'm not doing great. Can we talk today?\"",
-    "Say what you need: listen, advice, or just sit with me.",
+    "Say what you need: to be heard, some advice, or just company.",
     "No answer? Try the next person, a doctor or a helpline."
   ],
-  "caption": "How to ask for help when you're used to saying \"I'm fine\".\n\nSave the third card. The words are already written for you.\n\nSend this to someone who never asks.",
+  "caption": "How to ask for help when you're used to saying \"I'm fine\".\n\nSave slide 3. The words are already written for you.\n\nSend this to someone who never asks.",
   "hashtags": [
     "#askforhelp",
     "#mentalhealthsupport",
     "#youarenotalone",
     "#mentalhealthawareness"
   ],
-  "alt": "Text post. It reads: You need help and don't know how to say it. Pick one person. Someone who usually listens. Copy this: \"I'm not doing great. Can we talk today?\" Say what you need: listen, advice, or just sit with me. No answer? Try the next person, a doctor or a helpline.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You need help and don't know how to say it. Pick one person. Someone who usually listens. Copy this: \"I'm not doing great. Can we talk today?\" Say what you need: to be heard, some advice, or just company. No answer? Try the next person, a doctor or a helpline.",
+  "sources": [],
+  "pair": "cobalt"
 }

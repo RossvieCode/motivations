@@ -1,10 +1,12 @@
 {
   "pillar": "hope",
-  "style": "paint",
+  "style": "plain",
   "topic": "Nothing changed",
   "slides": [
-    "NOTHING HAS CHANGED.",
-    "YOU ASKED FOR HELP. YOU NEVER USED TO."
+    "You think nothing has changed.",
+    "You asked for help this year.",
+    "You never used to do that.",
+    "I hope you count it."
   ],
   "caption": "Progress in mental health is easy to miss from the inside.\n\nAsk someone who knows you: \"What do I do now that I didn't do last year?\"\n\nSend this to someone who thinks they're stuck.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#littlethings",
     "#slowliving"
   ],
-  "alt": "Text post. It reads: NOTHING HAS CHANGED. YOU ASKED FOR HELP. YOU NEVER USED TO.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You think nothing has changed. You asked for help this year. You never used to do that. I hope you count it.",
+  "sources": [],
+  "pair": "tomato"
 }

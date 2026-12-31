@@ -1,12 +1,12 @@
 {
   "pillar": "young",
-  "style": "message",
+  "style": "reel",
   "topic": "Don't know yet",
   "slides": [
-    "you asked what i'm doing with my life",
-    "i made up something about business",
-    "i don't know yet",
-    "is it ok if i don't know yet"
+    "You asked what I'm doing with my life.",
+    "I made up something about business.",
+    "I don't know yet.",
+    "I hope it's ok not to know yet."
   ],
   "caption": "Not knowing what to do with your life is an honest answer.\n\nTry a smaller question: what do you want to be a bit better at by June? If the pressure feels like too much, talk it through with an older person you trust.\n\nWhat do you say when they ask?",
   "hashtags": [
@@ -15,8 +15,8 @@
     "#youngadults",
     "#comparison"
   ],
-  "alt": "Text post. It reads: you asked what i'm doing with my life i made up something about business i don't know yet is it ok if i don't know yet",
+  "alt": "Text on a flat colour. It reads: You asked what I'm doing with my life. I made up something about business. I don't know yet. I hope it's ok not to know yet.",
   "sources": [],
-  "to": "cousin",
-  "music": "sad piano instrumental"
+  "music": "sad piano instrumental",
+  "pair": "sky"
 }

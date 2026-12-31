@@ -1,9 +1,14 @@
 {
   "pillar": "tools",
-  "style": "list",
+  "style": "plain",
   "topic": "Check first",
   "slides": [
-    "IT FEELS LIKE | CHECK FIRST\nI hate everyone | When did I eat?\nMy life is a mess | How did I sleep?\nNobody likes me | Who did I ask?\nI should quit | Is it Monday?"
+    "Before you decide your life is a mess:",
+    "When did you last eat?",
+    "How did you sleep?",
+    "Have you been outside today?",
+    "Have you spoken to anyone who likes you?",
+    "Start with whichever one made you pause."
   ],
   "caption": "Bad mood for no reason? Check the boring things first.\n\nIf you've eaten and slept and it still feels like this after two weeks, talk to a doctor.\n\nSend this to a friend who quits their job every Monday.\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -12,6 +17,7 @@
     "#selfawareness",
     "#mondaymood"
   ],
-  "alt": "Text post. It reads: IT FEELS LIKE | CHECK FIRST I hate everyone | When did I eat? My life is a mess | How did I sleep? Nobody likes me | Who did I ask? I should quit | Is it Monday?",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: Before you decide your life is a mess: When did you last eat? How did you sleep? Have you been outside today? Have you spoken to anyone who likes you? Start with whichever one made you pause.",
+  "sources": [],
+  "pair": "cobalt"
 }

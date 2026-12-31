@@ -1,10 +1,12 @@
 {
   "pillar": "self",
-  "style": "dictionary",
+  "style": "plain",
   "topic": "Called sensitive",
   "slides": [
-    "sensitive\nwhat they call you when you notice everything",
-    "alert\nwhat you had to be, to be safe"
+    "They call you sensitive.",
+    "You notice things.",
+    "You notice when someone's voice changes and when they go quiet.",
+    "I hope you use some of that care on yourself."
   ],
   "caption": "Being called \"too sensitive\" usually means you noticed something.\n\nYou catch the sigh, the shorter text, the door that closed a bit too hard. Next time, check one thing before you decide it's about you: did anyone actually say so?\n\nSend this to the friend who reads every room.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#anxietyrelief",
     "#selfawareness"
   ],
-  "alt": "Text post. It reads: sensitive what they call you when you notice everything alert what you had to be, to be safe",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: They call you sensitive. You notice things. You notice when someone's voice changes and when they go quiet. I hope you use some of that care on yourself.",
+  "sources": [],
+  "pair": "olive"
 }

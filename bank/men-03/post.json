@@ -1,12 +1,13 @@
 {
   "pillar": "men",
-  "style": "message",
+  "style": "reel",
   "topic": "You asked if I was good",
   "slides": [
-    "you asked if i was good",
-    "i said yeah",
-    "then i asked you and you said yeah",
-    "i don't think either of us was good"
+    "You asked if I was good.",
+    "I said yeah.",
+    "I asked you, and you said yeah.",
+    "I don't think either of us was.",
+    "I hope one of us asks twice."
   ],
   "caption": "Men's mental health in two words: \"You good?\" \"Yeah.\"\n\nAsk twice today. The second time, leave a gap and let it get awkward.\n\nSend this to the one who said yeah.\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -15,8 +16,8 @@
     "#brotherhood",
     "#mentalhealthawareness"
   ],
-  "alt": "Text post. It reads: you asked if i was good i said yeah then i asked you and you said yeah i don't think either of us was good",
+  "alt": "Text on a flat colour. It reads: You asked if I was good. I said yeah. I asked you, and you said yeah. I don't think either of us was. I hope one of us asks twice.",
   "sources": [],
-  "to": "bro",
-  "music": "sad piano instrumental"
+  "music": "sad piano instrumental",
+  "pair": "pink"
 }

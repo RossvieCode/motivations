@@ -12,11 +12,7 @@
 
 ## Look
 
-The signature look is the letter from Summer (`summer`), at least one a day once the agent writes its own posts. There are 13 others: television, highlighted book, torn dictionary, old phone message, red paint, stamped wall, pinned list, home video, typewriter, photocopy, handwritten photo note, broken lines and index cards. A look normally returns only after 8 others have been used. The television, phone message, home video and typewriter looks also become reels, with sound made by the program, so there is no music licence to worry about. Textures and most colours change with every post.
-
-Photos come from `library/`, made with Higgsfield. `library.json` holds the links, and the first weekly run downloads them. To add your own, put `name.jpg` in `library/` and add its name, link and description to `library.json`.
-
-**New Higgsfield photos every week (optional).** Higgsfield plan credits do not work from GitHub. The Higgsfield API has its own prepaid balance. Create a key at open.higgsfield.ai and save it as the secret `HF_KEY`, in the form `KEY_ID:KEY_SECRET`. Claude checks each new photo before it is used. Without a key, the library is used.
+One look: flat colour, one typeface, the page name at the foot. There are three kinds of post: the letter from Summer (`summer`), a short thought in slides (`plain`) and a video where the words appear line by line (`reel`). No photos are used, so no AI label is needed. The colours are in `PAIRS` in `agent/render.py`.
 
 ## Setup
 
@@ -47,14 +43,13 @@ At platform.claude.com, add a small credit, set a monthly spend limit and create
 | `IG_TOKEN` | Instagram token from step 2 |
 | `ANTHROPIC_API_KEY` | Claude key from step 3 |
 | `GH_PAT` (only for older Instagram login tokens) | GitHub token from step 4.2 |
-| `HF_KEY` (optional) | Higgsfield API key |
 
 4. Under **Variables**, add `PAUSED` = `true` for now. Optional: `PAGE_LANGUAGE` (`English` or `French`; the backup posts in `bank/` are in English).
 5. Upload everything in this folder, including the hidden `.github` folder.
 
 ### 5. Test and start
 1. Set `PAUSED` to `false`.
-2. **Actions > 1 - Write the week > Run workflow.** Run this before the first publish: it downloads the photos and draws the backup posts. Look at the images in `posts/` and `bank/`.
+2. **Actions > 1 - Write the week > Run workflow.** Run this before the first publish: it draws the backup posts. Look at the images in `posts/` and `bank/`.
 3. **Actions > 2 - Publish today > Run workflow**, with **Test only** ticked. Nothing is published.
 4. Run it again with **Test only** unticked. Your first post goes live.
 
@@ -72,5 +67,4 @@ Without `ANTHROPIC_API_KEY`, the agent publishes the prepared posts in `bank/`, 
 - **Remove an upcoming post:** delete its folder in `posts/`.
 - **Change topics or voice:** edit `agent/guide.md`.
 - **Something failed:** GitHub emails you, if Actions notifications are on.
-- **AI label:** only posts with AI photos carry it, because Instagram stops recommending realistic AI photos without it. For your own real photos, add `"ai": false` to their entry in `library.json`, and no label is used.
 - **Music:** reels use a track from Meta's catalogue when Meta allows it for the account. Otherwise they keep the sound made by the program.

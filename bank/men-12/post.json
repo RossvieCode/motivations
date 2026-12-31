@@ -1,12 +1,13 @@
 {
   "pillar": "men",
-  "style": "message",
+  "style": "reel",
   "topic": "To the boys",
   "slides": [
-    "nobody's going to say it so i will",
-    "last year was rough for me",
-    "i should have called one of you",
-    "anyway. football thursday?"
+    "To the boys:",
+    "Nobody's going to say it, so I will.",
+    "Last year was rough for me.",
+    "I should have called one of you.",
+    "Football on Thursday?"
   ],
   "caption": "Male friendship often needs a ball, a car or a job to do before anyone talks.\n\nUse that. Plan the football, then ask on the way home.\n\nSend this to the group chat and see who answers.",
   "hashtags": [
@@ -15,8 +16,8 @@
     "#brotherhood",
     "#mentalhealthawareness"
   ],
-  "alt": "Text post. It reads: nobody's going to say it so i will last year was rough for me i should have called one of you anyway. football thursday?",
+  "alt": "Text on a flat colour. It reads: To the boys: Nobody's going to say it, so I will. Last year was rough for me. I should have called one of you. Football on Thursday?",
   "sources": [],
-  "to": "the boys",
-  "music": "nostalgic guitar instrumental"
+  "music": "nostalgic guitar instrumental",
+  "pair": "butter"
 }

@@ -1,11 +1,12 @@
 {
   "pillar": "drive",
-  "style": "crt",
+  "style": "reel",
   "topic": "Got up anyway",
   "slides": [
-    "YOU GOT UP",
-    "NOBODY CLAPPED",
-    "YOU GOT UP ANYWAY"
+    "You got up today.",
+    "Nobody clapped.",
+    "I noticed.",
+    "I hope the next hour is a little easier."
   ],
   "caption": "Getting out of bed on a low day is work, even if nobody sees it.\n\nPick one thing for this morning. One. Do it before you check what everybody else is doing.\n\nSend this to someone who is having a slow start.",
   "hashtags": [
@@ -14,7 +15,8 @@
     "#smallsteps",
     "#keepgoing"
   ],
-  "alt": "Text post. It reads: YOU GOT UP NOBODY CLAPPED YOU GOT UP ANYWAY",
+  "alt": "Text on a flat colour. It reads: You got up today. Nobody clapped. I noticed. I hope the next hour is a little easier.",
   "sources": [],
-  "music": "hopeful ambient instrumental"
+  "music": "hopeful ambient instrumental",
+  "pair": "butter"
 }

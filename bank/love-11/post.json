@@ -1,10 +1,11 @@
 {
   "pillar": "love",
-  "style": "dictionary",
+  "style": "plain",
   "topic": "Chemistry",
   "slides": [
-    "chemistry\nwhat you called the knot in your stomach",
-    "interest\nthey text back and you can still eat"
+    "You called it chemistry.",
+    "It was a knot in your stomach.",
+    "I hope the next one texts back, and you can still eat."
   ],
   "caption": "Butterflies and anxiety can feel almost the same.\n\nAfter you see them, check how you feel an hour later: calmer, or busy decoding?\n\nSend this to the friend who says \"but the chemistry\".",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#friendship",
     "#overthinking"
   ],
-  "alt": "Text post. It reads: chemistry what you called the knot in your stomach interest they text back and you can still eat",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You called it chemistry. It was a knot in your stomach. I hope the next one texts back, and you can still eat.",
+  "sources": [],
+  "pair": "brown"
 }

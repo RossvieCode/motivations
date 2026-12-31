@@ -1,10 +1,11 @@
 {
   "pillar": "men",
-  "style": "dictionary",
+  "style": "plain",
   "topic": "Fine",
   "slides": [
-    "fine\nwhat he says so you can get on with your day",
-    "wait\nwhat he hopes you'll do"
+    "He says he's fine so you can get on with your day.",
+    "He hopes you'll wait.",
+    "I hope you stay ten seconds longer."
   ],
   "caption": "\"I'm fine\" can be a test nobody knows they're taking.\n\nWhen he says it, stay ten seconds longer. If it's you saying it, try \"not great, but I'll tell you later\".\n\nWho in your life is always fine?",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#brotherhood",
     "#mentalhealthawareness"
   ],
-  "alt": "Text post. It reads: fine what he says so you can get on with your day wait what he hopes you'll do",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: He says he's fine so you can get on with your day. He hopes you'll wait. I hope you stay ten seconds longer.",
+  "sources": [],
+  "pair": "olive"
 }

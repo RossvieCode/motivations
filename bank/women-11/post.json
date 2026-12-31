@@ -1,10 +1,11 @@
 {
   "pillar": "women",
-  "style": "paint",
+  "style": "plain",
   "topic": "You look tired",
   "slides": [
-    "YOU LOOK TIRED.",
-    "THANKS. I DID IT ALL MYSELF."
+    "\"You look tired.\"",
+    "She did it all herself.",
+    "I hope someone says \"sit down, I'll cook.\""
   ],
   "caption": "\"You look tired\" is rarely followed by \"so I'll cook\".\n\nIf you notice someone's tired, skip the comment and take one job off them.\n\nSend this to a woman who will laugh and then sigh.",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#mentalload",
     "#boundaries"
   ],
-  "alt": "Text post. It reads: YOU LOOK TIRED. THANKS. I DID IT ALL MYSELF.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: \"You look tired.\" She did it all herself. I hope someone says \"sit down, I'll cook.\"",
+  "sources": [],
+  "pair": "cobalt"
 }

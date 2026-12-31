@@ -1,11 +1,13 @@
 {
   "pillar": "drive",
-  "style": "typewriter",
+  "style": "reel",
   "topic": "Reasons I didn't run",
   "slides": [
     "Reasons I didn't go for a run:",
-    "Rain.\nWrong socks.\nPeople have eyes.",
-    "I went at six. Nobody looked.\n\nOne dog looked."
+    "It might rain.",
+    "I had the wrong socks.",
+    "People might look.",
+    "I went at six. Nobody looked."
   ],
   "caption": "Fear of being watched stops a lot of good plans.\n\nGo at a quiet hour, go slowly, go for ten minutes. Walking counts.\n\nWhat's your best excuse?\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -14,7 +16,8 @@
     "#smallsteps",
     "#keepgoing"
   ],
-  "alt": "Text post. It reads: Reasons I didn't go for a run: Rain. Wrong socks. People have eyes. I went at six. Nobody looked.  One dog looked.",
+  "alt": "Text on a flat colour. It reads: Reasons I didn't go for a run: It might rain. I had the wrong socks. People might look. I went at six. Nobody looked.",
   "sources": [],
-  "music": "playful light piano instrumental"
+  "music": "playful light piano instrumental",
+  "pair": "pink"
 }

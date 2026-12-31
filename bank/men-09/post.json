@@ -1,10 +1,11 @@
 {
   "pillar": "men",
-  "style": "highlight",
+  "style": "plain",
   "topic": "Going well",
   "slides": [
-    "He told them the new job was going well,",
-    "and practised the sentence again on the way home."
+    "He told them the new job was going well.",
+    "He practised that sentence on the way home.",
+    "I hope he has one friend who gets the real version."
   ],
   "caption": "Men under pressure often report good news only.\n\nTell one friend the unedited version this week. Start with: \"Honestly, it's harder than I said.\"\n\nSend this to a man with a new job, a new baby or a new city.",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#brotherhood",
     "#mentalhealthawareness"
   ],
-  "alt": "Text post. It reads: He told them the new job was going well, and practised the sentence again on the way home.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: He told them the new job was going well. He practised that sentence on the way home. I hope he has one friend who gets the real version.",
+  "sources": [],
+  "pair": "forest"
 }

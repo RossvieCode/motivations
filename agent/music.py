@@ -3,7 +3,7 @@ import json, os, re
 import requests
 import meta
 
-MOODS = {"crt": "dark ambient synth instrumental", "message": "sad piano instrumental", "vhs": "nostalgic melancholy instrumental", "typewriter": "soft piano instrumental"}
+MOODS = {"reel": "warm soft piano instrumental"}
 # These titles do not belong on a page for vulnerable people.
 AVOID = re.compile(r"suicid|kill|dead|death|\bdie\b|dying|blood|murder|drug|cocaine|drunk|sex|naked|hate|bitch|fuck|revenge|christmas|remix|party|good vibes|happy|fun\b|dance", re.I)
 

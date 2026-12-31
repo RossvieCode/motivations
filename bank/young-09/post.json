@@ -1,10 +1,12 @@
 {
   "pillar": "young",
-  "style": "highlight",
+  "style": "plain",
   "topic": "Everyone in the photo",
   "slides": [
-    "Everyone in the photo was laughing,",
-    "and most of them went home wondering if they'd been annoying."
+    "Everyone in the photo was laughing.",
+    "Most of them went home wondering if they'd been annoying.",
+    "I hope someone texts to say it was fun.",
+    "You could be the one."
   ],
   "caption": "Social anxiety after a good time is very common, and hardly anyone admits it.\n\nText one of them: \"Today was fun.\" You might save them an evening of worrying.\n\nSend this to someone in your last group photo.\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#youngadults",
     "#comparison"
   ],
-  "alt": "Text post. It reads: Everyone in the photo was laughing, and most of them went home wondering if they'd been annoying.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: Everyone in the photo was laughing. Most of them went home wondering if they'd been annoying. I hope someone texts to say it was fun. You could be the one.",
+  "sources": [],
+  "pair": "tomato"
 }

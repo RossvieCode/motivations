@@ -1,12 +1,13 @@
 {
   "pillar": "women",
-  "style": "message",
+  "style": "reel",
   "topic": "No reason",
   "slides": [
-    "i can't come tonight",
-    "no reason",
-    "i deleted the reason four times",
-    "i'm just home. it's really nice"
+    "I can't come tonight.",
+    "There's no reason.",
+    "I deleted the reason four times.",
+    "I'm just at home, and it's really nice.",
+    "I hope you get an evening like this."
   ],
   "caption": "Saying no without explaining feels illegal the first time.\n\nWrite your next no, then delete everything after the first sentence.\n\nWhat was the last excuse you invented just to stay home?",
   "hashtags": [
@@ -15,8 +16,8 @@
     "#mentalload",
     "#boundaries"
   ],
-  "alt": "Text post. It reads: i can't come tonight no reason i deleted the reason four times i'm just home. it's really nice",
+  "alt": "Text on a flat colour. It reads: I can't come tonight. There's no reason. I deleted the reason four times. I'm just at home, and it's really nice. I hope you get an evening like this.",
   "sources": [],
-  "to": "group chat",
-  "music": "calm acoustic instrumental"
+  "music": "calm acoustic instrumental",
+  "pair": "brown"
 }

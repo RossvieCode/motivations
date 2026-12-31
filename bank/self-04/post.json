@@ -1,11 +1,13 @@
 {
   "pillar": "self",
-  "style": "typewriter",
+  "style": "reel",
   "topic": "You too",
   "slides": [
-    "What I said to the waiter:\n\n\"You too.\"",
-    "What he had said to me:\n\n\"Enjoy your meal.\"",
-    "How long I've thought about it:\n\nfour years."
+    "The waiter said \"enjoy your meal.\"",
+    "You said \"you too.\"",
+    "That was four years ago.",
+    "I promise he has forgotten.",
+    "I hope you can too."
   ],
   "caption": "Overthinking at its finest. The waiter forgot before he reached the kitchen.\n\nNext time an old awkward moment comes back, say out loud: \"Nobody is holding this but me.\" Then put it down.\n\nWhat's your four-year-old moment?",
   "hashtags": [
@@ -14,7 +16,8 @@
     "#mentalhealthawareness",
     "#selfawareness"
   ],
-  "alt": "Text post. It reads: What I said to the waiter:  \"You too.\" What he had said to me:  \"Enjoy your meal.\" How long I've thought about it:  four years.",
+  "alt": "Text on a flat colour. It reads: The waiter said \"enjoy your meal.\" You said \"you too.\" That was four years ago. I promise he has forgotten. I hope you can too.",
   "sources": [],
-  "music": "quirky piano instrumental"
+  "music": "quirky piano instrumental",
+  "pair": "cobalt"
 }

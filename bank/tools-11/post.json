@@ -1,9 +1,13 @@
 {
   "pillar": "tools",
-  "style": "list",
+  "style": "plain",
   "topic": "Your head says",
   "slides": [
-    "YOUR HEAD SAYS | YOU COULD SAY\nEveryone noticed | Two people did, briefly\nI always ruin it | I ruined one dinner\nThey hate me | They haven't answered\nI can't do this | I can't do this alone"
+    "What your head says, and what's closer to true:",
+    "Everyone noticed.\n\nTwo people did, briefly.",
+    "I always ruin it.\n\nI ruined one dinner.",
+    "They hate me.\n\nThey haven't answered yet.",
+    "I can't do this.\n\nI can't do this alone."
   ],
   "caption": "Negative self-talk likes big words: everyone, always, never.\n\nSwap one big word for the exact one today.\n\nSave this, and tell us which line is yours.\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -12,6 +16,7 @@
     "#anxietyrelief",
     "#mentalhealthtips"
   ],
-  "alt": "Text post. It reads: YOUR HEAD SAYS | YOU COULD SAY Everyone noticed | Two people did, briefly I always ruin it | I ruined one dinner They hate me | They haven't answered I can't do this | I can't do this alone",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: What your head says, and what's closer to true: Everyone noticed.  Two people did, briefly. I always ruin it.  I ruined one dinner. They hate me.  They haven't answered yet. I can't do this.  I can't do this alone.",
+  "sources": [],
+  "pair": "tomato"
 }

@@ -1,10 +1,11 @@
 {
   "pillar": "women",
-  "style": "highlight",
+  "style": "plain",
   "topic": "The scissors",
   "slides": [
-    "She sat down for the first time at 9:40 p.m.,",
-    "and somebody asked where the scissors were."
+    "She sat down for the first time at 9:40 p.m.",
+    "Somebody asked where the scissors were.",
+    "I hope she stayed sitting."
   ],
   "caption": "The mental load includes knowing where everything is, all the time.\n\nTonight, try this answer: \"Have a look, I'm sitting down.\" Then stay seated.\n\nSend this to the woman who knows where the scissors are.",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#mentalload",
     "#boundaries"
   ],
-  "alt": "Text post. It reads: She sat down for the first time at 9:40 p.m., and somebody asked where the scissors were.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: She sat down for the first time at 9:40 p.m. Somebody asked where the scissors were. I hope she stayed sitting.",
+  "sources": [],
+  "pair": "ink"
 }

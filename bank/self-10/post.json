@@ -1,12 +1,13 @@
 {
   "pillar": "self",
-  "style": "message",
+  "style": "reel",
   "topic": "To me at 11 p.m.",
   "slides": [
-    "you won't fix your whole life tonight",
-    "it's late and you haven't had dinner",
-    "put down the list",
-    "we'll look at it tomorrow with toast"
+    "A text to me, at 11 p.m.:",
+    "You won't fix your whole life tonight.",
+    "You haven't had dinner.",
+    "Put down the list.",
+    "We'll look at it tomorrow, with toast."
   ],
   "caption": "Overthinking at night makes every problem look urgent.\n\nMake a rule: no life decisions after ten. Write it down and leave it for breakfast.\n\nSend this to your friend who plans a new life every night.",
   "hashtags": [
@@ -15,8 +16,8 @@
     "#mentalhealthawareness",
     "#selfawareness"
   ],
-  "alt": "Text post. It reads: you won't fix your whole life tonight it's late and you haven't had dinner put down the list we'll look at it tomorrow with toast",
+  "alt": "Text on a flat colour. It reads: A text to me, at 11 p.m.: You won't fix your whole life tonight. You haven't had dinner. Put down the list. We'll look at it tomorrow, with toast.",
   "sources": [],
-  "to": "me, at 11 pm",
-  "music": "sad piano instrumental"
+  "music": "sad piano instrumental",
+  "pair": "cobalt"
 }

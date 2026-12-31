@@ -1,10 +1,12 @@
 {
   "pillar": "hope",
-  "style": "highlight",
+  "style": "plain",
   "topic": "A good quiet",
   "slides": [
-    "One day you will lock your own front door, and the house will be quiet,",
-    "and it will be a good quiet."
+    "One day you'll lock your own front door and the house will be quiet.",
+    "It will be a good quiet.",
+    "I hope you're already there.",
+    "If you're not, I hope it's close."
   ],
   "caption": "What peace can sound like: nothing. A fridge humming. Your own key in the door.\n\nIf you already have this, tell the others what it's like.\n\nFollow @summersaveus for more like this, every day.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#livingalone",
     "#mentalhealthmatters"
   ],
-  "alt": "Text post. It reads: One day you will lock your own front door, and the house will be quiet, and it will be a good quiet.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: One day you'll lock your own front door and the house will be quiet. It will be a good quiet. I hope you're already there. If you're not, I hope it's close.",
+  "sources": [],
+  "pair": "forest"
 }

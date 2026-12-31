@@ -1,12 +1,13 @@
 {
   "pillar": "love",
-  "style": "message",
+  "style": "reel",
   "topic": "Four drafts",
   "slides": [
-    "you didn't reply for 3 hours",
-    "i wrote 4 drafts asking what i did wrong",
-    "then you said your phone died",
-    "i believed you. my stomach didn't"
+    "You didn't reply for three hours.",
+    "I wrote four messages asking what I did wrong.",
+    "Then you said your phone had died.",
+    "I believed you. My stomach didn't.",
+    "I hope one day silence is just silence."
   ],
   "caption": "Texting anxiety: three hours of silence and you have already written the breakup.\n\nBefore draft number five, put the phone in another room for ten minutes.\n\nSend this to the friend who has read your drafts.",
   "hashtags": [
@@ -15,9 +16,9 @@
     "#relationships",
     "#overthinking"
   ],
-  "alt": "Text post. It reads: you didn't reply for 3 hours i wrote 4 drafts asking what i did wrong then you said your phone died i believed you. my stomach didn't",
+  "alt": "Text on a flat colour. It reads: You didn't reply for three hours. I wrote four messages asking what I did wrong. Then you said your phone had died. I believed you. My stomach didn't. I hope one day silence is just silence.",
   "sources": [],
-  "to": "you",
   "music": "sad piano instrumental",
-  "track": "Hidden Beneath"
+  "track": "Hidden Beneath",
+  "pair": "sky"
 }

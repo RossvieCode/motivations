@@ -1,12 +1,13 @@
 {
   "pillar": "hope",
-  "style": "message",
+  "style": "reel",
   "topic": "Small news",
   "slides": [
-    "good news",
-    "well, small news",
-    "i slept. like properly slept",
-    "that's it. that's the news"
+    "A text to my sister:",
+    "Good news.",
+    "Well, small news.",
+    "I slept. Properly slept.",
+    "That's all. I wanted to tell someone."
   ],
   "caption": "After weeks of bad sleep, one good night is a headline.\n\nTell someone your small news today. They might have some too.\n\nSend this to the person who gets your boring updates.",
   "hashtags": [
@@ -15,8 +16,8 @@
     "#littlethings",
     "#slowliving"
   ],
-  "alt": "Text post. It reads: good news well, small news i slept. like properly slept that's it. that's the news",
+  "alt": "Text on a flat colour. It reads: A text to my sister: Good news. Well, small news. I slept. Properly slept. That's all. I wanted to tell someone.",
   "sources": [],
-  "to": "my sister",
-  "music": "hopeful piano instrumental"
+  "music": "hopeful piano instrumental",
+  "pair": "brown"
 }

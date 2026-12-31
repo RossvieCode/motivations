@@ -1,10 +1,11 @@
 {
   "pillar": "hope",
-  "style": "dictionary",
+  "style": "plain",
   "topic": "Rest, now",
   "slides": [
-    "rest\nwhat you promised yourself when everything is done",
-    "now\nwhen that is"
+    "You promised yourself you'd rest when everything was done.",
+    "Everything will never be done.",
+    "I hope you lie down for twenty minutes anyway."
   ],
   "caption": "Rest without guilt is hard when the list never ends.\n\nThe list will still be there in twenty minutes. Lie down first.\n\nSend this to someone who is still working.",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#selfcaretips",
     "#mentalhealthmatters"
   ],
-  "alt": "Text post. It reads: rest what you promised yourself when everything is done now when that is",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You promised yourself you'd rest when everything was done. Everything will never be done. I hope you lie down for twenty minutes anyway.",
+  "sources": [],
+  "pair": "sky"
 }

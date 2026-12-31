@@ -1,9 +1,14 @@
 {
   "pillar": "tools",
-  "style": "list",
+  "style": "plain",
   "topic": "Looks like, can be",
   "slides": [
-    "LOOKS LIKE | CAN BE\nCancelling plans | Running on empty\nJoking all the time | Hoping you won't ask\nSnapping at people | Weeks of bad sleep\nBeing \"so busy\" | Avoiding the quiet"
+    "What it looks like, and what it can be:",
+    "Cancelling plans.\n\nRunning on empty.",
+    "Joking all the time.\n\nHoping you won't ask.",
+    "Snapping at people.\n\nWeeks of bad sleep.",
+    "Always being busy.\n\nAvoiding the quiet.",
+    "I hope you thought of someone. Ask them."
   ],
   "caption": "Signs someone is struggling don't always look sad.\n\nThese are only maybes, so don't guess. Ask: \"You've seemed different lately. How are you, really?\"\n\nSave it, and think of one name.",
   "hashtags": [
@@ -12,6 +17,7 @@
     "#burnout",
     "#anxiety"
   ],
-  "alt": "Text post. It reads: LOOKS LIKE | CAN BE Cancelling plans | Running on empty Joking all the time | Hoping you won't ask Snapping at people | Weeks of bad sleep Being \"so busy\" | Avoiding the quiet",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: What it looks like, and what it can be: Cancelling plans.  Running on empty. Joking all the time.  Hoping you won't ask. Snapping at people.  Weeks of bad sleep. Always being busy.  Avoiding the quiet. I hope you thought of someone. Ask them.",
+  "sources": [],
+  "pair": "tomato"
 }

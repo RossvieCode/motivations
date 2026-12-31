@@ -1,10 +1,11 @@
 {
   "pillar": "hope",
-  "style": "broken",
+  "style": "plain",
   "topic": "You laughed",
   "slides": [
-    "you laughed\n\nand forgot\nto check\nwho was\nlooking",
-    "that was it\n\nthat was\nthe good part"
+    "You laughed today.",
+    "You forgot to check who was looking.",
+    "I hope it happens again soon."
   ],
   "caption": "Feeling better can arrive for three seconds, in the middle of a stupid joke.\n\nYou don't have to hold on to it. Just notice it was there.\n\nSend this to the person who makes you laugh like that.",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#littlethings",
     "#slowliving"
   ],
-  "alt": "Text post. It reads: you laughed  and forgot to check who was looking that was it  that was the good part",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You laughed today. You forgot to check who was looking. I hope it happens again soon.",
+  "sources": [],
+  "pair": "pink"
 }

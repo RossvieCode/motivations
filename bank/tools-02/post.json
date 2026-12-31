@@ -1,17 +1,23 @@
 {
   "pillar": "tools",
-  "style": "list",
+  "style": "plain",
   "topic": "What you say",
   "slides": [
-    "WHAT YOU SAY | WHAT YOU MEAN\nI'm just tired | I'm sad\nI don't mind | I do mind\nNo worries! | Many worries\nI'm fine | Please ask me again"
+    "What you say, and what you mean:",
+    "I'm just tired.\n\nI'm sad.",
+    "I don't mind.\n\nI do mind.",
+    "No worries.\n\nI'm very worried.",
+    "I'm fine.\n\nPlease ask me again.",
+    "I hope someone asks again."
   ],
-  "caption": "People pleasing has its own language. Here is the translation.\n\nPick the line on the left you say every week. Try the right side with one safe person.\n\nSave it, then send it to the friend who always says \"no worries\".",
+  "caption": "People pleasing has its own language. Here is the translation.\n\nPick the one you say every week. Try the honest version with one safe person.\n\nSave it, then send it to the friend who always says \"no worries\".",
   "hashtags": [
     "#peoplepleasing",
     "#communication",
     "#friendship",
     "#mentalhealthawareness"
   ],
-  "alt": "Text post. It reads: WHAT YOU SAY | WHAT YOU MEAN I'm just tired | I'm sad I don't mind | I do mind No worries! | Many worries I'm fine | Please ask me again",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: What you say, and what you mean: I'm just tired.  I'm sad. I don't mind.  I do mind. No worries.  I'm very worried. I'm fine.  Please ask me again. I hope someone asks again.",
+  "sources": [],
+  "pair": "pink"
 }

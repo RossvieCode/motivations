@@ -1,11 +1,14 @@
 {
   "pillar": "men",
-  "style": "typewriter",
+  "style": "reel",
   "topic": "Last five calls",
   "slides": [
-    "Last five calls with my best friend:",
-    "Need a lift?\nStill got my charger?\nWho won?\nHappy birthday.\nHappy birthday.",
-    "The last two were a year apart.\n\nI'm calling him today."
+    "Your last five calls with your best friend:",
+    "A lift.",
+    "A phone charger.",
+    "The match.",
+    "Happy birthday, two years in a row.",
+    "I hope you call him today for no reason."
   ],
   "caption": "Male friendship can fade without anyone doing anything wrong.\n\nOpen your contacts and find the one you miss. \"You came to mind\" is enough of a reason.\n\nSend this instead, if calling feels strange.",
   "hashtags": [
@@ -14,7 +17,8 @@
     "#brotherhood",
     "#mentalhealthawareness"
   ],
-  "alt": "Text post. It reads: Last five calls with my best friend: Need a lift? Still got my charger? Who won? Happy birthday. Happy birthday. The last two were a year apart.  I'm calling him today.",
+  "alt": "Text on a flat colour. It reads: Your last five calls with your best friend: A lift. A phone charger. The match. Happy birthday, two years in a row. I hope you call him today for no reason.",
   "sources": [],
-  "music": "nostalgic piano instrumental"
+  "music": "nostalgic piano instrumental",
+  "pair": "ink"
 }

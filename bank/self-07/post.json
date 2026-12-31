@@ -1,10 +1,11 @@
 {
   "pillar": "self",
-  "style": "stamp",
+  "style": "plain",
   "topic": "Replaying it",
   "slides": [
-    "YOU REPLAY THE WORST THING YOU SAID.",
-    "THEY'RE HOME REPLAYING THEIRS."
+    "You keep replaying the worst thing you said.",
+    "They're at home replaying theirs.",
+    "I hope you remember one good moment from tonight."
   ],
   "caption": "Social anxiety after a nice evening: three hours of fun, then a full review in bed.\n\nName one good moment from tonight before you allow yourself the bad one.\n\nSend this to the friend who texts \"was I weird?\" after every party.",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#mentalhealthawareness",
     "#selfawareness"
   ],
-  "alt": "Text post. It reads: YOU REPLAY THE WORST THING YOU SAID. THEY'RE HOME REPLAYING THEIRS.",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You keep replaying the worst thing you said. They're at home replaying theirs. I hope you remember one good moment from tonight.",
+  "sources": [],
+  "pair": "brown"
 }

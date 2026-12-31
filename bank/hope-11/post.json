@@ -1,10 +1,11 @@
 {
   "pillar": "hope",
-  "style": "broken",
+  "style": "plain",
   "topic": "A plate",
   "slides": [
-    "somebody\nkept you\na plate\n\nand made\nno fuss\nabout it",
-    "be that\nfor someone\n\nthis week"
+    "Somebody once kept you a plate and made no fuss about it.",
+    "You still remember it.",
+    "I hope you get to do that for someone this week."
   ],
   "caption": "Kindness that helps is often small and slightly practical.\n\nPick one person. Save them a seat, a plate or a lift home.\n\nWho kept you a plate once?",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#littlethings",
     "#slowliving"
   ],
-  "alt": "Text post. It reads: somebody kept you a plate  and made no fuss about it be that for someone  this week",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: Somebody once kept you a plate and made no fuss about it. You still remember it. I hope you get to do that for someone this week.",
+  "sources": [],
+  "pair": "brown"
 }

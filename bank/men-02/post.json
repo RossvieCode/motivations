@@ -1,10 +1,12 @@
 {
   "pillar": "men",
-  "style": "photocopy",
+  "style": "plain",
   "topic": "Who carried him",
   "slides": [
-    "HE CARRIED EVERYBODY",
-    "ASK WHO CARRIED HIM"
+    "He carried everybody.",
+    "Ask who carried him.",
+    "I hope somebody does.",
+    "If it's you, I hope you let them."
   ],
   "caption": "The strong friend gets called for everything and asked about nothing.\n\nAsk him who he calls. Don't rush him, he may not have been asked before.\n\nSend this to a brother, a cousin, a friend.",
   "hashtags": [
@@ -13,7 +15,7 @@
     "#brotherhood",
     "#mentalhealthawareness"
   ],
-  "alt": "Text post. It reads: HE CARRIED EVERYBODY ASK WHO CARRIED HIM",
+  "alt": "Text on a flat colour. It reads: He carried everybody. Ask who carried him. I hope somebody does. If it's you, I hope you let them.",
   "sources": [],
-  "photo": "jacket"
+  "pair": "forest"
 }

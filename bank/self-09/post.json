@@ -1,11 +1,12 @@
 {
   "pillar": "self",
-  "style": "crt",
+  "style": "reel",
   "topic": "Nothing is wrong",
   "slides": [
-    "NOTHING IS WRONG",
-    "SO YOU WENT LOOKING",
-    "COME BACK. SIT DOWN."
+    "Nothing is wrong.",
+    "You went looking anyway.",
+    "Come back. Sit down.",
+    "I hope you can stay for a while."
   ],
   "caption": "Some people relax. Others check that everything is locked, answered and forgiven first.\n\nToday, leave one small thing unchecked and see what happens.\n\nSend this to someone who can't sit still.",
   "hashtags": [
@@ -14,7 +15,8 @@
     "#mentalhealthawareness",
     "#selfawareness"
   ],
-  "alt": "Text post. It reads: NOTHING IS WRONG SO YOU WENT LOOKING COME BACK. SIT DOWN.",
+  "alt": "Text on a flat colour. It reads: Nothing is wrong. You went looking anyway. Come back. Sit down. I hope you can stay for a while.",
   "sources": [],
-  "music": "dark ambient synth instrumental"
+  "music": "dark ambient synth instrumental",
+  "pair": "olive"
 }

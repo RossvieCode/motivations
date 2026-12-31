@@ -1,10 +1,11 @@
 {
   "pillar": "drive",
-  "style": "dictionary",
+  "style": "plain",
   "topic": "Late or early",
   "slides": [
-    "late\nhow you've felt at every age so far",
-    "early\nwhat you'd call it from eighty"
+    "You've felt late at every age so far.",
+    "At eighty, you'd call this early.",
+    "I hope you give it fifteen minutes today."
   ],
   "caption": "Feeling behind in life happens at 17, at 25 and at 40. The feeling doesn't check your age.\n\nPick the thing you think you're late for. Give it fifteen minutes today.\n\nSend this to a friend with a birthday coming.",
   "hashtags": [
@@ -13,6 +14,7 @@
     "#smallsteps",
     "#keepgoing"
   ],
-  "alt": "Text post. It reads: late how you've felt at every age so far early what you'd call it from eighty",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: You've felt late at every age so far. At eighty, you'd call this early. I hope you give it fifteen minutes today.",
+  "sources": [],
+  "pair": "olive"
 }

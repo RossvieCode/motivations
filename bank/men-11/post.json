@@ -1,10 +1,12 @@
 {
   "pillar": "men",
-  "style": "broken",
+  "style": "plain",
   "topic": "Work is good",
   "slides": [
-    "he sends\nmoney home\n\nand says\nwork is\ngood",
-    "call him\n\nand don't\nmention\nmoney"
+    "He sends money home and says work is good.",
+    "Call him today.",
+    "Don't mention money.",
+    "Ask what he ate. I hope he laughs."
   ],
   "caption": "Providing for everyone can get lonely, especially far from home.\n\nAsk him what he ate today. Ask who he spends Sundays with.\n\nSend this to someone who has a brother abroad.",
   "hashtags": [
@@ -13,6 +15,7 @@
     "#brotherhood",
     "#mentalhealthawareness"
   ],
-  "alt": "Text post. It reads: he sends money home  and says work is good call him  and don't mention money",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: He sends money home and says work is good. Call him today. Don't mention money. Ask what he ate. I hope he laughs.",
+  "sources": [],
+  "pair": "forest"
 }

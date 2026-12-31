@@ -1,21 +1,22 @@
 {
   "pillar": "tools",
-  "style": "card",
+  "style": "plain",
   "topic": "When a tone changes",
   "slides": [
     "Someone's tone changes and your whole body panics.",
     "Put both feet on the floor. Press down for ten seconds.",
     "Name the room, today's date and your age.",
-    "Ask yourself: what was actually said? Only the words.",
-    "You're allowed to answer later. Say: \"Give me an hour.\""
+    "Ask yourself what was actually said. Only the words.",
+    "You can answer later. Say \"give me an hour.\""
   ],
-  "caption": "Save this for the next time someone's voice changes and you stop breathing.\n\nYour body can react before you know why. These five cards slow it down. They won't suit everyone, and if panic is running your days, a doctor or counsellor can help.\n\nWhich card is the hardest for you?",
+  "caption": "Save this for the next time someone's voice changes and you stop breathing.\n\nYour body can react before you know why. These steps can slow it down. They won't suit everyone, and if panic is running your days, a doctor or counsellor can help.\n\nWhich step is the hardest for you?",
   "hashtags": [
     "#groundingtechniques",
     "#anxietyrelief",
     "#copingskills",
     "#overthinking"
   ],
-  "alt": "Text post. It reads: Someone's tone changes and your whole body panics. Put both feet on the floor. Press down for ten seconds. Name the room, today's date and your age. Ask yourself: what was actually said? Only the words. You're allowed to answer later. Say: \"Give me an hour.\"",
-  "sources": []
+  "alt": "Text on a flat colour. It reads: Someone's tone changes and your whole body panics. Put both feet on the floor. Press down for ten seconds. Name the room, today's date and your age. Ask yourself what was actually said. Only the words. You can answer later. Say \"give me an hour.\"",
+  "sources": [],
+  "pair": "olive"
 }
