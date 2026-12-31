@@ -1,12 +1,12 @@
-"""Draws the 12 looks. Textures are generated from a seed, so no two posts share the same paper or wall."""
-import pathlib, random, zlib
+"""Draws the 14 looks. Textures are generated from a seed, so no two posts share the same paper or wall."""
+import pathlib, random, re, zlib
 import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 W, H = 1080, 1350
 F = {"type": "Typewriter", "pixel": "Pixel", "pixelbold": "PixelBold", "book": "Book", "marker": "Marker2",
-     "hand": "Hand", "stamp": "Stamp", "cond": "Condensed", "ital": "SansItalic"}
+     "hand": "Hand", "stamp": "Stamp", "cond": "Condensed", "ital": "SansItalic", "summer": "Summer"}
 
 
 def font(name, size, weight=None):
@@ -305,8 +305,42 @@ def card(t, i, n, rng, rnd, post, photo):
     return grain(im, rng, 5, .35)
 
 
+# sky, sun, ground, ink
+SKIES = {"lemon": ((248, 206, 88), (255, 236, 160), (206, 70, 44), (60, 22, 18)), "pool": ((132, 198, 212), (252, 226, 138), (24, 82, 116), (14, 36, 62)),
+         "melon": ((240, 134, 114), (255, 208, 146), (38, 88, 64), (54, 12, 24)), "dusk": ((86, 52, 104), (186, 68, 78), (36, 24, 58), (255, 230, 196)),
+         "night": ((22, 38, 66), (58, 80, 116), (11, 19, 36), (250, 226, 176)), "mint": ((172, 212, 170), (250, 236, 158), (30, 84, 66), (18, 48, 40)),
+         "peach": ((250, 192, 152), (240, 122, 78), (138, 38, 48), (62, 16, 22)), "sand": ((236, 218, 184), (240, 158, 82), (184, 88, 50), (64, 32, 24))}
+
+
+def summer(t, i, n, rng, rnd, post, photo):
+    """The page's own look: a letter from Summer. The sun rises a little on every slide, and the last slide is signed."""
+    sky, sun, ground, fg = SKIES[post.get("sky") or post.setdefault("_sky", rnd.choice(list(SKIES)))]
+    im = surface(rng, sky, [(3, 1), (1.6, .4)], .016, .03, .016); hz = int(H * .85); up = i / max(1, n - 1)
+    big = Image.new("L", (W * 2, H * 2), 0); r = 235; cx, cy = 800 - 130 * up, hz - 20 - (hz - 270) * up
+    ImageDraw.Draw(big).ellipse([2 * (cx - r), 2 * (cy - r), 2 * (cx + r), 2 * (cy + r)], fill=255)
+    im = Image.composite(surface(rng, sun, [(3, 1), (1.6, .4)], .016, .02, .016), im, big.resize((W, H), Image.LANCZOS))
+    im.paste(surface(rng, ground, [(3, 1), (1.6, .4)], .022, .03, .02).crop((0, hz, W, H)), (0, hz))
+    t = re.sub(r'"([^"]*)"', "\u201c\\1\u201d", t); d = ImageDraw.Draw(im); last = i == n - 1; room = hz - 230 - (190 if last else 0)
+    f, lines, size, lh = fit(t, "summer", 890, room, 124 if i == 0 else 104, 52, 1.14); y = 110 + (room - len(lines) * lh) * (.5 if not last else .35)
+    for l in lines: d.text((92, y), l, font=f, fill=fg); y += lh
+    if last: d.text((92, y + 44), "love, Summer", font=font("marker", 84), fill=fg)
+    d.text((92, (hz + H) // 2), "SUMMER SAVE US", font=font("summer", 40), fill=(255, 238, 208), anchor="lm")
+    if not last: d.text((W - 92, (hz + H) // 2), "keep going" if i else "a letter for you", font=font("marker", 38), fill=(255, 238, 208), anchor="rm")
+    return grain(im, rng, 3, .06)
+
+
+def sign(im, style):
+    """The page's name under every post, in a colour that reads on that background."""
+    if style == "summer": return im
+    y = (1712 if style == "message" else 1500) if im.height > 1400 else im.height - (24 if style == "message" else 62); f = font("summer", 34); w = f.getlength("SUMMER SAVE US") / 2
+    lum = np.asarray(im.convert("L").crop((int(540 - w), y - 20, int(540 + w), y + 20))).mean()
+    c = Image.new("RGB", im.size, (28, 24, 24) if lum > 105 else (244, 232, 212)); m = Image.new("L", im.size, 0)
+    ImageDraw.Draw(m).text((540, y), "SUMMER SAVE US", font=f, fill=205, anchor="mm")
+    return Image.composite(c, im, m)
+
+
 DRAW = dict(card=card, crt=crt, highlight=highlight, dictionary=dictionary, message=message, paint=paint, stamp=stamp, list=twolist,
-            vhs=vhs, typewriter=typewriter, photocopy=photocopy, note=note, broken=broken)
+            vhs=vhs, typewriter=typewriter, photocopy=photocopy, note=note, broken=broken, summer=summer)
 
 
 def render(post, folder, photo=None):
@@ -316,4 +350,5 @@ def render(post, folder, photo=None):
     for i, t in enumerate(p["slides"]):
         t = t.replace("'", "’") if p["style"] != "message" else t
         im = DRAW[p["style"]](t, i, len(p["slides"]), np.random.default_rng(seed + i), rnd, p, photo)
+        im = sign(im, p["style"])
         im.save(folder / f"{i+1}.jpg", quality=91)

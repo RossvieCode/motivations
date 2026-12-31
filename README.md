@@ -12,7 +12,7 @@
 
 ## Look
 
-There are 13 looks: television, highlighted book, torn dictionary, old phone message, red paint, stamped wall, pinned list, home video, typewriter, photocopy, handwritten photo note, broken lines and index cards. A look normally returns only after 8 others have been used. The television, phone message, home video and typewriter looks also become reels, with sound made by the program, so there is no music licence to worry about. Textures and most colours change with every post.
+The signature look is the letter from Summer (`summer`), at least one a day once the agent writes its own posts. There are 13 others: television, highlighted book, torn dictionary, old phone message, red paint, stamped wall, pinned list, home video, typewriter, photocopy, handwritten photo note, broken lines and index cards. A look normally returns only after 8 others have been used. The television, phone message, home video and typewriter looks also become reels, with sound made by the program, so there is no music licence to worry about. Textures and most colours change with every post.
 
 Photos come from `library/`, made with Higgsfield. `library.json` holds the links, and the first weekly run downloads them. To add your own, put `name.jpg` in `library/` and add its name, link and description to `library.json`.
 

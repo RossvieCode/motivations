@@ -38,7 +38,8 @@ def pick(day, log):
     hour = now().hour; fits = THEMES[0 if hour < 12 else 1 if hour < 17 else 2]
     ready += sorted(bank, key=lambda f: f.name.split("-")[0] not in fits)      # morning posts in the morning, and so on
     for f in ready:
-        if (f / "post.json").exists() and (f / "1.jpg").exists() and f.relative_to(ROOT).as_posix() not in used: return f
+        if not (f / "post.json").exists() or not (f / "1.jpg").exists() or f.relative_to(ROOT).as_posix() in used: continue
+        if load(f / "post.json").get("on", day.isoformat()) == day.isoformat(): return f      # "on" ties a post to one date
     return None
 
 

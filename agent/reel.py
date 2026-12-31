@@ -53,7 +53,7 @@ def make(post, out, photo=None):
                     if k.startswith("_") and k != "_shown": p.setdefault(k, v)
                 if shown is not None: rnd.setstate(state)
                 if im.height != 1920: c = Image.new("RGB", (1080, 1920), (9, 9, 10)); c.paste(im, (0, 285)); im = c
-                return np.asarray(im)
+                return np.asarray(render.sign(im, style))
             if style in ("message", "typewriter"):
                 step = 2; speed = .075 if style == "message" else .055
                 for c in range(step, len(t) + step, step):
@@ -67,7 +67,7 @@ def make(post, out, photo=None):
         wav = f"{tmp}/a.wav"
         with wave.open(wav, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE); w.writeframes(sound(now, cuts, clicks, style, rng, rnd).tobytes())
         cmd = [ffmpeg(), "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1080x1920", "-r", str(FPS), "-i", "-", "-i", wav,
-               "-c:v", "libx264", "-preset", "fast", "-crf", "30", "-maxrate", "2500k", "-bufsize", "5M", "-pix_fmt", "yuv420p", "-g", "48",
+               "-c:v", "libx264", "-preset", "fast", "-crf", "33", "-maxrate", "1700k", "-bufsize", "5M", "-pix_fmt", "yuv420p", "-g", "48",
                "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", "-shortest", str(out)]
         pr = subprocess.Popen(cmd, stdin=subprocess.PIPE); done, clock, f = 0, 0.0, 0
         for img, dur in shots:

@@ -26,6 +26,16 @@ This guide keeps the page consistent. The agent reads it before writing and revi
 - No words such as journey, embrace, unlock, navigate, tapestry, reminder, worthy, warrior, "healing isn't linear", "you are enough", "inner peace".
 - No long dashes, no emoji. Write original lines only. Never copy a known quote, lyric or poem, and never credit a line to a real person.
 
+# 1b. Who is talking: Summer
+
+The page has one voice, and its name is **Summer**: a warm friend who writes short letters to people going through a lot. She notices small things (cold tea, the long way home, the jacket pocket), teases gently, and always wishes people well. She never lectures, never says she has the answers and never pretends to be a therapist or a real person with a biography.
+
+- **The letter** is the page's signature, at least one a day. It opens by naming who it is for ("To the man who says he's fine:"), goes on with wishes and small observations, and ends with one thing to do tonight. Every slide is signed SUMMER SAVE US, so a shared slide always says where it came from.
+- **Wishes** start with "I hope" or "May", and hold one exact ordinary detail. "I hope you eat while it's still hot" works. "I hope you find peace" does not.
+- **The ritual:** the caption of a letter always ends with "Which line was yours? Tell me the number." and "love, Summer".
+- **Seasons matter:** write for the week people are in, such as exams, holidays, Mondays, payday, rain.
+- Other pages do affirmations in their own style. Never copy their lines, colours or lettering.
+
 # 2. What the research supports
 
 | Finding | How to use it in posts | Source |
@@ -68,7 +78,7 @@ Three posts a day: **morning** is motivation or a tool, **midday** speaks to wom
 - **Only original lines and pictures.** Pages that mainly repost are no longer recommended to new people.
 - Never beg for likes, tags or follows.
 
-**Look:** the program picks one of 13 looks for each post, so neighbouring posts never look alike.
+**Look:** the program draws the letter in its own look every day, and picks one of 13 other looks for the rest. The page name is on every slide.
 
 **Caption, in this order**
 

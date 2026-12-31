@@ -26,8 +26,9 @@ def choose_looks(keys, log, scores=None):
     seq = [e.get("style") for e in log[-10:]] + [load(f).get("style") for f in sorted(POSTS.glob("*/post.json")) if f.parent.name[:10] >= today().isoformat()]
     have_photos = bool(photos.names() or os.getenv("HF_KEY")); out = {}
     for k in keys:
+        if k.endswith("-3"): out[k] = "summer"; seq.append("summer"); continue      # the evening letter is the page's signature
         tools = pillar(k) == "tools"
-        ok = [s for s, v in STYLES.items() if bool(v.get("tools")) == tools and (have_photos or not v["photo"])]
+        ok = [s for s, v in STYLES.items() if s != "summer" and bool(v.get("tools")) == tools and (have_photos or not v["photo"])]
         for gap in range(6, -1, -1):
             free = [s for s in ok if s not in (seq[-gap:] if gap else [])]
             if free: break

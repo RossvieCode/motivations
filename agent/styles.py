@@ -13,4 +13,5 @@ STYLES = {
     "note":       dict(slides=4, max=70,  photo=True,  brief="Handwritten over a flash photo. Casual, like a note to a friend."),
     "broken":     dict(slides=2, max=90,  photo=False, brief="Italic words on a dark colour, broken over 3 to 7 very short lines, with empty lines as pauses. Slide 2 turns it."),
     "card":       dict(slides=5, max=105, photo=False, tools=True, brief="Index cards people save. Slide 1 names the exact moment it is for. Slides 2 to 5 are one doable instruction each. Give a topic of at most 30 characters, it is printed on every card."),
+    "summer":     dict(slides=7, max=150, photo=False, brief="The page's signature look: a letter from Summer, a warm friend. Slide 1 says who the letter is for, or the wish. Slides 2 to 6 each stand alone, because people share single slides: a wish (I hope, May), or one thing Summer noticed, always with one exact ordinary detail. Slide 7 is one small thing to do tonight and a goodbye. The program signs it."),
 }
