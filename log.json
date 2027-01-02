@@ -95,5 +95,17 @@
     "folder": "bank/love-03",
     "kind": "slides",
     "media_id": "18115568626903381"
+  },
+  {
+    "date": "2027-01-02",
+    "time": "2027-01-02T07:13:47+02:00",
+    "pillar": "tools",
+    "style": "plain",
+    "topic": "Before you send it",
+    "hook": "You wrote a very long message and you're still angry.",
+    "sources": [],
+    "folder": "bank/tools-07",
+    "kind": "slides",
+    "media_id": "18134319403853432"
   }
 ]
